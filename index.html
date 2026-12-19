@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="India macro desk: RBI policy, yield curve, markets, India and global event calendar, policymaker commentary and top news.">
+<meta name="theme-color" content="#0f1d33">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Macro Desk">
+<meta property="og:title" content="Nexus Equity · Macro Desk India">
+<meta property="og:description" content="RBI policy, yields, markets, event calendar and commentary that move Indian markets.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c25e12'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' fill='white' text-anchor='middle'%3ENX%3C/text%3E%3C/svg%3E">
+<title>Macro Desk · India · Nexus Equity</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f5f7; --surface: #ffffff; --sunk: #f7f8fa; --line: #e6e8ec; --line-2: #eef0f3;
+  --ink: #14161a; --ink-2: #5d6470; --ink-3: #8a909b;
+  --accent: #2563eb; --accent-soft: #eaf1fe;
+  --dove: #257de0; --hawk: #e0484a; --neutral: #9aa0a8;
+  --up: #0f7b3a; --down: #c62828; --up-soft: #e8f5ec; --down-soft: #fdecec;
+  --high: #d93a3c; --high-soft: #fdecec; --medium: #c86a1c; --medium-soft: #fdf1e6; --low: #8a909b; --low-soft: #f1f2f4;
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.06);
+  --india: #c25e12; --india-soft: #fdf6ef;
+  --bar: #0f1d33; --bar-ink-2: #a9b6cc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0d0f12; --surface: #16191e; --sunk: #1b1f25; --line: #262b33; --line-2: #20242b;
+    --ink: #eceef1; --ink-2: #a3a9b3; --ink-3: #737a85;
+    --accent: #5b9bff; --accent-soft: #1a2638;
+    --dove: #4a9af0; --hawk: #f06466; --neutral: #707781;
+    --up: #4cc47a; --down: #f07070; --up-soft: #15261c; --down-soft: #2c1819;
+    --high: #f06466; --high-soft: #2c1819; --medium: #e8964f; --medium-soft: #2b2016; --low: #8a909b; --low-soft: #20242b;
+    --shadow: none;
+    --india: #f0a05a; --india-soft: #1d1813;
+    --bar: #0a1424; --bar-ink-2: #8f9db3;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 14px/1.5 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+.num, .tab-num { font-variant-numeric: tabular-nums; }
+
+/* ---------- top bar ---------- */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  max-width: 1480px; margin: 0 auto; padding: 22px 28px 14px; }
+.brand h1 { margin: 0; font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+.brand .sub { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.live { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--up); margin-right: 6px; vertical-align: 1px; }
+.next { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 10px 16px; box-shadow: var(--shadow); }
+.next .k { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.next .t { font-weight: 600; }
+.next .w { color: var(--ink-2); font-size: 13px; }
+.next .cd { font-size: 20px; font-weight: 700; color: var(--high); white-space: nowrap; padding-left: 14px; border-left: 1px solid var(--line); }
+
+/* ---------- layout ---------- */
+main { max-width: 1480px; margin: 0 auto; padding: 0 28px 40px; display: grid; gap: 18px; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); min-width: 0; display: flex; flex-direction: column; }
+.card-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 14px 18px 12px; border-bottom: 1px solid var(--line-2); }
+.card-h h2 { margin: 0; font-size: 15px; font-weight: 650; }
+.card-h .hint { color: var(--ink-3); font-size: 12px; font-weight: 400; margin-top: 1px; }
+.card-b { padding: 14px 18px 16px; min-height: 0; }
+.span12 { grid-column: span 12; } .span7 { grid-column: span 7; } .span5 { grid-column: span 5; }
+.stack { display: grid; gap: 18px; align-content: start; }
+@media (max-width: 1100px) { .span7, .span5 { grid-column: span 12; } .next { width: 100%; } }
+.scroll { overflow: auto; scrollbar-width: thin; }
+
+.nexts { display: flex; gap: 12px; flex-wrap: wrap; }
+.next.in { border-left: 3px solid var(--india); }
+.next.in .cd { color: var(--india); }
+.next:not(.in) .cd { color: var(--ink-2); font-size: 17px; }
+
+/* ---------- market strip ---------- */
+.strip { display: grid; grid-template-columns: 5fr 5fr; }
+.mgroup { min-width: 0; }
+.mgroup.in { background: var(--india-soft); border-radius: 13px 0 0 13px; border-right: 1px solid var(--line); }
+.mlabel { font-size: 11px; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-3); padding: 12px 16px 0; }
+.mgroup.in .mlabel { color: var(--india); }
+.tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+@media (max-width: 1300px) { .strip { grid-template-columns: 1fr; } .mgroup.in { border-radius: 13px 13px 0 0; border-right: 0; border-bottom: 1px solid var(--line); } }
+@media (max-width: 700px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.mgroup .tile { padding-top: 6px; }
+.span4 { grid-column: span 4; }
+@media (max-width: 1250px) { .span4 { grid-column: span 6; } }
+@media (max-width: 800px) { .span4 { grid-column: span 12; } }
+.india-card { border-top: 3px solid var(--india); }
+.ev.in { grid-template-columns: 50px minmax(0, 1fr) auto; }
+.ev .angle { grid-column: auto; }
+.ev.in .tt { font-weight: 650; }
+.ev.in .tm { color: var(--india); }
+.angle { color: var(--ink-3); font-size: 12px; margin-top: 2px; }
+.tile { padding: 14px 16px 12px; border-right: 1px solid var(--line-2); min-width: 0; }
+.tile:last-child { border-right: 0; }
+.tile .n { color: var(--ink-2); font-size: 12px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile .v { font-size: 19px; font-weight: 650; margin-top: 2px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tile .c { font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tile svg { display: block; width: 100%; height: 28px; margin-top: 8px; }
+.up { color: var(--up); } .down { color: var(--down); }
+
+/* ---------- segmented controls ---------- */
+.seg { display: inline-flex; background: var(--sunk); border: 1px solid var(--line); border-radius: 9px; padding: 2px; }
+.seg button { border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 12px; font-weight: 500;
+  padding: 4px 10px; border-radius: 7px; cursor: pointer; white-space: nowrap; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.ctrls { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* ---------- events ---------- */
+.day { position: sticky; top: 0; background: var(--surface); z-index: 1; display: flex; align-items: baseline; gap: 8px;
+  font-size: 12px; font-weight: 650; color: var(--ink-2); padding: 12px 0 6px; border-bottom: 1px solid var(--line-2); }
+.day:first-child { padding-top: 0; }
+.day .today { color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 0 6px; font-size: 11px; }
+.ev { display: grid; grid-template-columns: 50px 46px minmax(0, 1fr) auto; gap: 10px; align-items: start; padding: 9px 0; border-bottom: 1px solid var(--line-2); }
+.ev:last-child { border-bottom: 0; }
+.ev .tm { font-variant-numeric: tabular-nums; font-weight: 600; font-size: 13px; }
+.ev .tt { font-weight: 500; }
+.ev .fx { color: var(--ink-2); font-size: 12px; margin-top: 1px; font-variant-numeric: tabular-nums; }
+.ev .fx b { color: var(--ink); font-weight: 600; }
+.ev .cd { color: var(--ink-3); font-size: 12px; white-space: nowrap; text-align: right; }
+.ev.past { opacity: .5; }
+.ev.out { opacity: 1; }
+.ev .fx b.act { font-size: 14px; font-weight: 700; }
+.ev .ok { color: var(--up); font-weight: 600; }
+.tag { display: inline-block; font-size: 10.5px; font-weight: 650; letter-spacing: .04em; color: var(--ink-2); background: var(--sunk);
+  border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; line-height: 18px; text-align: center; min-width: 30px; }
+.pill { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 6px; padding: 1px 7px; margin-top: 2px; }
+.pill.High { color: var(--high); background: var(--high-soft); }
+.pill.Medium { color: var(--medium); background: var(--medium-soft); }
+.pill.Low { color: var(--low); background: var(--low-soft); }
+.approx { color: var(--ink-3); font-weight: 400; }
+
+/* ---------- news ---------- */
+.tabs { display: flex; gap: 4px; }
+.tabs button { border: 0; background: transparent; font: inherit; font-size: 13px; font-weight: 600; color: var(--ink-3);
+  padding: 4px 2px; margin-right: 12px; border-bottom: 2px solid transparent; cursor: pointer; }
+.tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.story { padding: 11px 0; border-bottom: 1px solid var(--line-2); display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px; }
+.story:last-child { border-bottom: 0; }
+.story .rk { color: var(--ink-3); font-weight: 650; font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+.story .hl { font-weight: 550; line-height: 1.4; }
+.story .ms { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin-top: 5px; color: var(--ink-3); font-size: 12px; }
+.src { display: inline-block; font-size: 11px; color: var(--ink-2); background: var(--sunk); border: 1px solid var(--line); border-radius: 5px; padding: 0 6px; line-height: 18px; }
+.cov { font-size: 11px; font-weight: 650; color: var(--accent); background: var(--accent-soft); border-radius: 5px; padding: 0 6px; line-height: 18px; }
+.take { color: var(--ink-2); font-size: 13px; margin-top: 4px; }
+
+/* ---------- commentary ---------- */
+.post { padding: 13px 0; border-bottom: 1px solid var(--line-2); }
+.post:last-child { border-bottom: 0; }
+.post .ms { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--ink-3); font-size: 12px; }
+.post .tt { font-weight: 600; margin: 4px 0 2px; line-height: 1.4; }
+.post .sp { color: var(--ink-2); font-size: 12.5px; }
+.post ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink); font-size: 13.5px; }
+.post li { margin: 2px 0; }
+.post blockquote { margin: 8px 0 0; padding: 2px 0 2px 12px; border-left: 3px solid var(--line); color: var(--ink-2); font-style: italic; font-size: 13px; }
+.kind { font-size: 11px; font-weight: 600; color: var(--ink-2); text-transform: capitalize; }
+.tone { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 650; border-radius: 6px; padding: 1px 7px; }
+.tone i { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.tone.Hawkish { color: var(--hawk); background: var(--high-soft); } .tone.Hawkish i { background: var(--hawk); }
+.tone.Dovish { color: var(--dove); background: var(--accent-soft); } .tone.Dovish i { background: var(--dove); }
+.tone.Neutral { color: var(--ink-2); background: var(--sunk); } .tone.Neutral i { background: var(--neutral); }
+.star { font-size: 11px; font-weight: 650; color: var(--medium); background: var(--medium-soft); border-radius: 6px; padding: 1px 7px; }
+
+/* ---------- tone tracker ---------- */
+.tone-row { display: grid; grid-template-columns: 40px minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 6px 0; }
+.tone-row .lbl { font-weight: 650; font-size: 13px; }
+.tone-row svg { width: 100%; height: 38px; display: block; overflow: visible; }
+.tone-row .avg { text-align: right; font-size: 12px; }
+.axis-lbl { display: flex; justify-content: space-between; color: var(--ink-3); font-size: 11px; margin: 0 94px 0 50px; }
+.legend { display: flex; gap: 14px; color: var(--ink-2); font-size: 12px; flex-wrap: wrap; margin-top: 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+/* ---------- FPI + data ---------- */
+.flows svg { width: 100%; height: 120px; display: block; }
+.kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.kpi { background: var(--sunk); border-radius: 10px; padding: 10px 12px; }
+.kpi .k { color: var(--ink-2); font-size: 12px; }
+.kpi .v { font-size: 18px; font-weight: 650; font-variant-numeric: tabular-nums; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line-2); }
+th { color: var(--ink-3); font-weight: 500; font-size: 12px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.empty { color: var(--ink-3); font-size: 13px; padding: 14px 0; text-align: center; }
+.note { color: var(--ink-3); font-size: 12px; }
+footer { max-width: 1480px; margin: 0 auto; padding: 0 28px 28px; color: var(--ink-3); font-size: 12px; }
+/* ---------- organisation shell ---------- */
+.appbar { position: sticky; top: 0; z-index: 15; background: var(--bar); color: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.2); }
+.appbar-in { max-width: 1480px; margin: 0 auto; padding: 10px 28px; display: flex; align-items: center; gap: 28px; }
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo .mark { width: 34px; height: 34px; border-radius: 9px; background: var(--india); color: #fff; display: grid; place-items: center;
+  font-weight: 800; font-size: 13px; letter-spacing: .02em; }
+.logo .org { font-weight: 700; font-size: 15px; line-height: 1.2; }
+.logo .app { font-size: 12px; color: var(--bar-ink-2); }
+.appbar nav { display: flex; gap: 4px; flex: 1; flex-wrap: wrap; }
+.appbar nav a { color: var(--bar-ink-2); font-size: 13px; font-weight: 500; padding: 6px 10px; border-radius: 7px; }
+.appbar nav a:hover { color: #fff; background: rgba(255,255,255,.08); }
+.clock { text-align: right; }
+#clock { font-weight: 650; font-variant-numeric: tabular-nums; font-size: 14px; }
+.clock .upd { font-size: 12px; color: var(--bar-ink-2); }
+@media (max-width: 1000px) { .appbar nav { display: none; } }
+main { padding-top: 6px; }
+.sec-h { display: flex; align-items: baseline; gap: 12px; margin: 14px 0 -4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.sec-h h3 { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+.sec-h span { color: var(--ink-3); font-size: 12px; }
+.span3 { grid-column: span 3; }
+@media (max-width: 1250px) { .span3 { grid-column: span 6; } }
+@media (max-width: 800px) { .span3 { grid-column: span 12; } }
+
+/* policy snapshot */
+.repo { display: flex; align-items: flex-end; gap: 14px; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--line-2); }
+.repo .k { color: var(--ink-2); font-size: 12px; font-weight: 600; }
+.repo .big { font-size: 40px; font-weight: 750; letter-spacing: -.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.chg { font-size: 12px; font-weight: 650; border-radius: 6px; padding: 2px 8px; }
+.chg.hike { color: var(--hawk); background: var(--high-soft); } .chg.cut { color: var(--dove); background: var(--accent-soft); }
+.chg.hold { color: var(--ink-2); background: var(--sunk); }
+.rates { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 10px; padding: 14px 0; border-bottom: 1px solid var(--line-2); }
+.rates .k { color: var(--ink-3); font-size: 11.5px; }
+.rates .v { font-weight: 650; font-size: 15px; font-variant-numeric: tabular-nums; }
+.mpc { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 14px; }
+.mpc .k { color: var(--ink-3); font-size: 11.5px; }
+.mpc .v { font-weight: 600; }
+.mpc .s { color: var(--ink-2); font-size: 12px; }
+
+/* yield curve */
+.curve-kpi { display: flex; gap: 20px; margin-bottom: 6px; flex-wrap: wrap; }
+.curve-kpi .k { color: var(--ink-3); font-size: 11.5px; }
+.curve-kpi .v { font-weight: 650; font-size: 18px; font-variant-numeric: tabular-nums; }
+#curve svg { width: 100%; height: 190px; display: block; overflow: visible; }
+#curve text { font: 11px "Segoe UI", system-ui, sans-serif; fill: var(--ink-2); }
+#curve text.val { fill: var(--ink); font-weight: 600; }
+
+/* coming up */
+#glance .nexts { flex-direction: column; gap: 10px; }
+#glance .next { box-shadow: none; background: var(--sunk); border-color: var(--line-2); justify-content: space-between; padding: 10px 12px; }
+#glance .next .cd { font-size: 17px; }
+.counts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.counts .v { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.counts .k { color: var(--ink-2); font-size: 12px; }
+
+/* data status */
+.status-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; }
+@media (max-width: 1100px) { .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.status-grid h4 { margin: 0 0 6px; font-size: 12px; color: var(--ink-2); font-weight: 650; }
+.st { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 12.5px; padding: 4px 0; border-bottom: 1px dashed var(--line-2); }
+.st i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.st .ok { background: var(--up); } .st .warn { background: var(--medium); } .st .bad { background: var(--down); }
+.st .t { color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.st .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+  box-shadow: 0 6px 20px rgba(0,0,0,.14); border-radius: 9px; padding: 7px 10px; font-size: 12px; max-width: 320px; display: none; z-index: 20; }
+#data { overflow-x: auto; }
+@media (max-width: 1250px) { .news-card { grid-column: span 12; } }
+.stale { color: #ffb4a8; font-weight: 650; }
+
+/* ---------- FII / DII calendar ---------- */
+:root { --fii: #2563eb; --dii: #c25e12; --idx: #7c3aed; --stk: #0d8a72; }
+@media (prefers-color-scheme: dark) { :root { --fii: #5b9bff; --dii: #d9803a; --idx: #9b7bf0; --stk: #1f9e84; } }
+.fd-ctl { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.fd-nav { display: inline-flex; align-items: center; gap: 4px; }
+.fd-nav b { min-width: 122px; text-align: center; font-size: 13px; font-weight: 650; }
+.fd-nav button { border: 1px solid var(--line); background: var(--sunk); color: var(--ink); border-radius: 8px; width: 32px; height: 32px; font: inherit; font-size: 16px; line-height: 1; cursor: pointer; }
+.fd-nav button:disabled { opacity: .35; cursor: default; }
+.fd-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.fd-grid .hd { color: var(--ink-3); font-size: 11.5px; font-weight: 600; text-align: center; padding-bottom: 2px; }
+.fd-c { border: 1px solid var(--line-2); border-radius: 9px; min-height: 74px; padding: 6px 8px; background: var(--surface); color: var(--ink); font: inherit; text-align: left; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+button.fd-c { cursor: pointer; }
+button.fd-c:hover { border-color: var(--ink-3); }
+button.fd-c[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.fd-c .d { font-size: 11.5px; font-weight: 600; color: var(--ink-2); }
+.fd-c .r { display: flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 650; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fd-c .r i, .fd-leg i { width: 7px; height: 7px; border-radius: 50%; flex: none; display: inline-block; }
+.fd-c .r em { font-style: normal; font-weight: 500; font-size: 11px; color: var(--ink-3); min-width: 20px; }
+.fd-c .one { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 8px; }
+.fd-c.off { background: transparent; border-style: dashed; color: var(--ink-3); }
+.fd-c.off span { font-size: 11px; color: var(--ink-3); }
+.fd-c.wk { background: var(--sunk); }
+.fd-leg { display: flex; gap: 14px; flex-wrap: wrap; color: var(--ink-2); font-size: 12px; margin-top: 10px; }
+.fd-leg span { display: inline-flex; gap: 6px; align-items: center; }
+#fdSide h4 { margin: 0 0 4px; font-size: 13px; font-weight: 650; }
+#fdSide table { margin-bottom: 14px; }
+#fdSide svg { width: 100%; height: 170px; display: block; }
+#tilesIn { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.strip { grid-template-columns: 6fr 5fr; }
+@media (max-width: 1300px) { .strip { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { #tilesIn { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .fd-grid { gap: 4px; }
+  .fd-c { padding: 5px 4px; min-height: 62px; border-radius: 7px; }
+  .fd-c .r { font-size: 10.5px; gap: 3px; letter-spacing: -.02em; }
+  .fd-c .r i { width: 5px; height: 5px; }
+  .fd-c .r em { display: none; }
+  .fd-c .one { font-size: 11.5px; margin-top: 6px; letter-spacing: -.02em; }
+  .fd-c.off span { font-size: 9.5px; }
+  .fd-ctl { width: 100%; justify-content: space-between; }
+  .card-h .fd-ctl .seg { width: auto; }
+  .card-h .fd-ctl #fdMkt { width: 100%; }
+}
+@media (max-width: 374px) {
+  .fd-grid { gap: 3px; }
+  .fd-c { padding: 5px 2px; }
+  .fd-c .r { font-size: 9.5px; gap: 2px; }
+  .fd-c .one { font-size: 11px; }
+}
+
+/* ---------- adaptive: laptop, tablet, phone ---------- */
+body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+.appbar-in { flex-wrap: wrap; row-gap: 4px; }
+@media (max-width: 1000px) {
+  .appbar nav { display: flex; order: 3; flex: 0 0 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; }
+  .appbar nav::-webkit-scrollbar { display: none; }
+  .appbar nav a { white-space: nowrap; }
+  .clock { margin-left: auto; }
+  .sec-h { scroll-margin-top: 110px; }
+}
+@media (max-width: 640px) {
+  .appbar-in { padding: 8px 14px 4px; gap: 10px; }
+  .logo .mark { width: 30px; height: 30px; font-size: 12px; }
+  .logo .org { font-size: 14px; }
+  #clock { font-size: 12.5px; }
+  .clock .upd { font-size: 11px; }
+  main { padding: 4px 10px 24px; gap: 12px; }
+  footer { padding: 0 14px calc(20px + env(safe-area-inset-bottom)); }
+  .card { border-radius: 12px; }
+  .card-h { padding: 12px 14px 10px; }
+  .card-b { padding: 12px 14px 14px; }
+  .sec-h { margin-top: 10px; flex-wrap: wrap; row-gap: 0; }
+  .card-h .seg { display: flex; width: 100%; }
+  .card-h .seg button { flex: 1; }
+  .tabs { overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs button { white-space: nowrap; }
+  .scroll { max-height: 72vh !important; }
+  .repo .big { font-size: 34px; }
+  .rates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mpc { grid-template-columns: 1fr; }
+  .mlabel { padding: 10px 12px 0; }
+  .tile { padding: 10px 12px; border-bottom: 1px solid var(--line-2); }
+  .tiles .tile:nth-child(2n) { border-right: 0; }
+  .tile .v { font-size: 17px; }
+  .ev { grid-template-columns: 42px 36px minmax(0, 1fr) auto; gap: 8px; }
+  .ev.in { grid-template-columns: 42px minmax(0, 1fr) auto; }
+  .status-grid { grid-template-columns: 1fr; }
+  .tone-row { grid-template-columns: 34px minmax(0, 1fr) 76px; }
+  .axis-lbl { margin: 0 86px 0 44px; }
+  .counts .v { font-size: 20px; }
+  #glance .next .cd { font-size: 15px; }
+}
+@media (max-width: 380px) {
+  .logo .app { display: none; }
+  .ev .cd .pill { font-size: 10px; padding: 1px 5px; }
+}
+@media (pointer: coarse) {
+  .seg button { padding: 7px 12px; font-size: 13px; }
+  .tabs button { padding: 8px 2px; }
+  .appbar nav a { padding: 8px 10px; }
+}
+@media print {
+  .appbar { position: static; }
+  .scroll { max-height: none !important; overflow: visible; }
+  .seg, #tip { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header class="appbar">
+  <div class="appbar-in">
+    <div class="logo"><span class="mark">NX</span><div><div class="org">Nexus Equity</div><div class="app">Macro Desk · India</div></div></div>
+    <nav>
+      <a href="#overview">Overview</a><a href="#markets">Markets</a><a href="#fiidii">FII / DII</a><a href="#calendar">Calendar &amp; news</a>
+      <a href="#commentary">Commentary</a><a href="#sources">Data status</a>
+    </nav>
+    <div class="clock"><div id="clock"></div><div class="upd"><span class="live"></span><span id="updated"></span></div></div>
+  </div>
+</header>
+
+<main>
+  <div class="sec-h span12" id="overview"><h3>Overview</h3><span id="ovSub">India policy settings, rates and what is coming up</span></div>
+
+  <section class="card span5 india-card">
+    <div class="card-h"><div><h2>India policy snapshot</h2><div class="hint" id="policyHint">Reserve Bank of India</div></div></div>
+    <div class="card-b" id="policy"></div>
+  </section>
+
+  <section class="card span4">
+    <div class="card-h"><div><h2>India yield curve</h2><div class="hint" id="curveHint">G-sec &amp; T-bill yields vs repo · RBI</div></div></div>
+    <div class="card-b" id="curve"></div>
+  </section>
+
+  <section class="card span3">
+    <div class="card-h"><div><h2>Coming up</h2><div class="hint">next 7 days</div></div></div>
+    <div class="card-b" id="glance"><div class="nexts" id="next"></div><div id="counts"></div></div>
+  </section>
+
+  <div class="sec-h span12" id="markets"><h3>Markets</h3><span>last price · change on the day · one-month trend</span></div>
+  <section class="card span12"><div class="strip" id="tiles"></div></section>
+
+  <div class="sec-h span12" id="fiidii"><h3>FII &amp; DII flows</h3><span>cash market, futures and options, ₹ crore · + is net buying, − is net selling</span></div>
+  <section class="card span7 india-card">
+    <div class="card-h">
+      <div><h2>Flow calendar</h2><div class="hint" id="fdHint">NSE + BSE combined, provisional</div></div>
+      <div class="fd-ctl"><div class="seg" id="fdMkt"></div><div class="seg" id="fdWho"></div><div class="fd-nav" id="fdNav"></div></div>
+    </div>
+    <div class="card-b" id="fdCal"></div>
+  </section>
+  <section class="card span5">
+    <div class="card-h"><div><h2 id="fdTitle">Day and month detail</h2><div class="hint">tap a date in the calendar</div></div></div>
+    <div class="card-b" id="fdSide"></div>
+  </section>
+
+  <div class="sec-h span12" id="calendar"><h3>Calendar &amp; news</h3><span>all times IST</span></div>
+
+  <section class="card span4 india-card">
+    <div class="card-h">
+      <div><h2>India calendar</h2><div class="hint">IST · last 7 days’ results, then upcoming · ~ = expected date</div></div>
+      <div class="seg" id="inImpact"></div>
+    </div>
+    <div class="card-b scroll" style="max-height:600px" id="eventsIn"></div>
+  </section>
+
+  <section class="card span4">
+    <div class="card-h">
+      <div><h2>Global events that move India</h2><div class="hint">IST · with the channel into Indian markets</div></div>
+      <div class="seg" id="glImpact"></div>
+    </div>
+    <div class="card-b scroll" style="max-height:600px" id="eventsGl"></div>
+  </section>
+
+  <section class="card span4 news-card">
+    <div class="card-h">
+      <div class="tabs" id="newsTabs"></div>
+      <div class="hint" id="newsHint"></div>
+    </div>
+    <div class="card-b scroll" style="max-height:560px" id="news"></div>
+  </section>
+
+  <div class="sec-h span12" id="commentary"><h3>Commentary, tone &amp; flows</h3><span>what policymakers are saying, and where foreign money is going</span></div>
+
+  <section class="card span7">
+    <div class="card-h">
+      <div><h2>Central bank &amp; government commentary</h2><div class="hint">speeches, policy statements, minutes, data releases</div></div>
+      <div class="seg" id="feedSrc"></div>
+    </div>
+    <div class="card-b scroll" style="max-height:720px" id="feed"></div>
+  </section>
+
+  <div class="span5 stack">
+    <section class="card">
+      <div class="card-h"><div><h2>Policy tone</h2><div class="hint">each dot is one speech or statement · last 90 days</div></div></div>
+      <div class="card-b" id="tone"></div>
+    </section>
+    <section class="card">
+      <div class="card-h"><div><h2>FPI flows (NSDL)</h2><div class="hint">₹ crore, with IPOs and debt · dated one session after the trades</div></div></div>
+      <div class="card-b flows" id="flows"></div>
+    </section>
+    <section class="card">
+      <div class="card-h"><div><h2>Latest India data</h2><div class="hint">as released by PIB / RBI</div></div></div>
+      <div class="card-b" id="data"></div>
+    </section>
+  </div>
+
+  <div class="sec-h span12" id="sources"><h3>Data status</h3><span>last successful update for each source</span></div>
+  <section class="card span12"><div class="card-b" id="status"></div></section>
+</main>
+<footer id="foot"></footer>
+<div id="tip" role="tooltip"></div>
+
+<script id="payload" type="application/json">{"generated": "2026-12-20T01:15+05:30", "markets": [{"sym": "^NSEI", "name": "Nifty 50", "last": 25728.55, "chg_pct": 0.2661704387135755, "asof": "2026-12-18T15:41+05:30", "spark": [25227.9492, 25514.3008, 25800.5996, 25349.6504, 25819.25, 25884.5, 25607.1992, 26150.5508, 25893.25, 25670.0, 25648.5, 25698.9004, 25921.1992, 25935.3496, 25963.3496, 25719.4492, 25921.8008, 25931.5, 25900.5996, 25666.6992, 25660.25, 25728.5508]}, {"sym": "^NSEBANK", "name": "Bank Nifty", "last": 63909.6, "chg_pct": 0.5187972585610989, "asof": "2026-12-18T15:41+05:30", "spark": [62038.6484, 63063.0, 64635.1992, 62585.3516, 63703.25, 63535.3008, 63040.8984, 64787.1484, 64168.0508, 63785.5508, 63275.6992, 64118.75, 64265.6016, 64155.6484, 64295.9492, 63869.5508, 64552.8984, 64391.6484, 64081.75, 63250.9492, 63579.75, 63909.6016]}, {"sym": "^INDIAVIX", "name": "India VIX", "last": 13.392, "chg_pct": -5.423727794407219, "asof": "2026-12-18T15:48+05:30", "spark": [15.57, 16.11, 17.32, 17.7, 17.67, 16.84, 16.55, 16.16, 15.77, 16.1, 15.31, 15.06, 14.96, 14.43, 14.45, 14.52, 14.85, 14.97, 14.25, 14.58, 14.16, 13.39]}, {"sym": "INR=X", "name": "USD/INR", "last": 92.31, "chg_pct": 0.016146739484002026, "asof": "2026-12-19T09:00+05:30", "spark": [93.295, 92.673, 92.9152, 92.8066, 92.2376, 92.4499, 92.988, 92.2693, 92.5252, 92.9859, 92.25, 92.973, 92.7273, 92.5423, 92.4976, 92.746, 92.381, 92.1829, 92.01, 92.0952, 92.2951, 92.31]}, {"sym": "BZ=F", "name": "Brent", "last": 87.8, "chg_pct": -2.074507680279547, "asof": "2026-12-19T03:29+05:30", "spark": [91.98, 92.57, 89.37, 91.4, 94.61, 95.44, 95.66, 94.79, 95.33, 92.94, 91.63, 89.89, 90.75, 89.7, 90.18, 84.77, 84.78, 83.17, 86.18, 89.66, 90.02]}, {"sym": "^TNX", "name": "US 10Y", "last": 4.979, "chg_pct": 0.16092949381114607, "asof": "2026-12-19T01:29+05:30", "spark": [5.066, 5.052, 4.912, 4.918, 4.904, 4.848, 4.936, 4.923, 5.054, 5.076, 5.076, 5.022, 5.004, 5.004, 4.937, 4.929, 4.883, 4.859, 4.839, 4.895, 4.971, 4.979]}, {"sym": "DX-Y.NYB", "name": "DXY", "last": 106.441, "chg_pct": 0.3686911239892732, "asof": "2026-12-19T03:29+05:30", "spark": [103.9, 103.81, 104.32, 103.81, 103.67, 104.01, 104.39, 104.72, 104.84, 105.04, 104.9, 104.64, 104.74, 104.65, 105.67, 105.51, 105.92, 105.72, 106.62, 106.05, 106.29]}, {"sym": "^GSPC", "name": "S&P 500", "last": 7301.33, "chg_pct": 1.4552691676984697, "asof": "2026-12-19T03:10+05:30", "spark": [7175.8301, 6910.3901, 7237.1699, 7201.0898, 7182.7798, 7297.4902, 7344.73, 7404.2002, 7401.2598, 7405.98, 7297.0698, 7222.54, 7257.0801, 7258.0698, 7046.5698, 7066.1699, 6984.5801, 6893.46, 6974.0801, 7196.6001, 7301.3301]}, {"sym": "GC=F", "name": "Gold", "last": 3677.9, "chg_pct": -1.5182374597974668, "asof": "2026-12-19T03:29+05:30", "spark": [3685.5, 3515.3999, 3651.3999, 3561.8999, 3535.8, 3639.6001, 3665.8, 3627.7, 3679.5, 3770.8999, 3783.3, 3784.8, 3797.1001, 3801.8, 3745.8, 3743.7, 3689.6001, 3738.1001, 3638.8, 3734.6001, 3677.8999]}], "flows": [{"date": "2026-12-04", "fpi_equity": 447.49, "fpi_debt": -1436.78, "source": "NSDL"}, {"date": "2026-12-07", "fpi_equity": -94.2, "fpi_debt": -52.51, "source": "NSDL"}, {"date": "2026-12-08", "fpi_equity": 3141.62, "fpi_debt": -272.53, "source": "NSDL"}, {"date": "2026-12-09", "fpi_equity": -11397.67, "fpi_debt": -295.89, "source": "NSDL"}, {"date": "2026-12-10", "fpi_equity": 5373.61, "fpi_debt": 623.5, "source": "NSDL"}, {"date": "2026-12-11", "fpi_equity": 6987.0, "fpi_debt": 364.21, "source": "NSDL"}, {"date": "2026-12-14", "fpi_equity": 2493.54, "fpi_debt": -164.27, "source": "NSDL"}, {"date": "2026-12-15", "fpi_equity": 2764.35, "fpi_debt": -776.45, "source": "NSDL"}, {"date": "2026-12-16", "fpi_equity": 2713.89, "fpi_debt": -429.81, "source": "NSDL"}, {"date": "2026-12-17", "fpi_equity": 3028.78, "fpi_debt": -214.37, "source": "NSDL"}, {"date": "2026-12-18", "fpi_equity": 2940.15, "fpi_debt": 338.61, "source": "NSDL"}], "fiidii": [{"date": "2026-11-02", "fii_buy": null, "fii_sell": null, "fii_net": 3114.68, "dii_buy": null, "dii_sell": null, "dii_net": -392.2, "source": "Moneycontrol"}, {"date": "2026-11-03", "fii_buy": null, "fii_sell": null, "fii_net": 6836.81, "dii_buy": null, "dii_sell": null, "dii_net": -3678.85, "source": "Moneycontrol"}, {"date": "2026-11-04", "fii_buy": null, "fii_sell": null, "fii_net": 7284.03, "dii_buy": null, "dii_sell": null, "dii_net": -3712.23, "source": "Moneycontrol"}, {"date": "2026-11-05", "fii_buy": null, "fii_sell": null, "fii_net": 14974.68, "dii_buy": null, "dii_sell": null, "dii_net": -10444.54, "source": "Moneycontrol"}, {"date": "2026-11-06", "fii_buy": null, "fii_sell": null, "fii_net": 13749.82, "dii_buy": null, "dii_sell": null, "dii_net": -5968.7, "source": "Moneycontrol"}, {"date": "2026-11-08", "fii_buy": null, "fii_sell": null, "fii_net": -0.25, "dii_buy": null, "dii_sell": null, "dii_net": -700.31, "source": "Moneycontrol"}, {"date": "2026-11-09", "fii_buy": null, "fii_sell": null, "fii_net": 7212.22, "dii_buy": null, "dii_sell": null, "dii_net": -7172.53, "source": "Moneycontrol"}, {"date": "2026-11-11", "fii_buy": null, "fii_sell": null, "fii_net": 12563.33, "dii_buy": null, "dii_sell": null, "dii_net": -8434.53, "source": "Moneycontrol"}, {"date": "2026-11-12", "fii_buy": null, "fii_sell": null, "fii_net": 7830.6, "dii_buy": null, "dii_sell": null, "dii_net": -6331.17, "source": "Moneycontrol"}, {"date": "2026-11-13", "fii_buy": null, "fii_sell": null, "fii_net": 5736.55, "dii_buy": null, "dii_sell": null, "dii_net": -2253.58, "source": "Moneycontrol"}, {"date": "2026-11-16", "fii_buy": null, "fii_sell": null, "fii_net": 4864.68, "dii_buy": null, "dii_sell": null, "dii_net": -3519.05, "source": "Moneycontrol"}, {"date": "2026-11-17", "fii_buy": null, "fii_sell": null, "fii_net": 4195.38, "dii_buy": null, "dii_sell": null, "dii_net": 196.93, "source": "Moneycontrol"}, {"date": "2026-11-18", "fii_buy": null, "fii_sell": null, "fii_net": 5866.78, "dii_buy": null, "dii_sell": null, "dii_net": -3159.9, "source": "Moneycontrol"}, {"date": "2026-11-19", "fii_buy": null, "fii_sell": null, "fii_net": 7411.41, "dii_buy": null, "dii_sell": null, "dii_net": -1356.57, "source": "Moneycontrol"}, {"date": "2026-11-20", "fii_buy": null, "fii_sell": null, "fii_net": 10308.42, "dii_buy": null, "dii_sell": null, "dii_net": -4859.8, "source": "Moneycontrol"}, {"date": "2026-11-23", "fii_buy": null, "fii_sell": null, "fii_net": 5672.99, "dii_buy": null, "dii_sell": null, "dii_net": -2760.12, "source": "Moneycontrol"}, {"date": "2026-11-25", "fii_buy": null, "fii_sell": null, "fii_net": 4479.08, "dii_buy": null, "dii_sell": null, "dii_net": 4018.72, "source": "Moneycontrol"}, {"date": "2026-11-26", "fii_buy": null, "fii_sell": null, "fii_net": 5843.33, "dii_buy": null, "dii_sell": null, "dii_net": 5630.72, "source": "Moneycontrol"}, {"date": "2026-11-27", "fii_buy": null, "fii_sell": null, "fii_net": 1634.33, "dii_buy": null, "dii_sell": null, "dii_net": -556.42, "source": "Moneycontrol"}, {"date": "2026-11-30", "fii_buy": null, "fii_sell": null, "fii_net": 6305.37, "dii_buy": null, "dii_sell": null, "dii_net": -2305.55, "source": "Moneycontrol"}, {"date": "2026-12-01", "fii_buy": null, "fii_sell": null, "fii_net": 604.06, "dii_buy": null, "dii_sell": null, "dii_net": -119.36, "source": "Moneycontrol"}, {"date": "2026-12-02", "fii_buy": null, "fii_sell": null, "fii_net": 1288.4, "dii_buy": null, "dii_sell": null, "dii_net": 2268.03, "source": "Moneycontrol"}, {"date": "2026-12-03", "fii_buy": null, "fii_sell": null, "fii_net": -1096.08, "dii_buy": null, "dii_sell": null, "dii_net": 18.03, "source": "Moneycontrol"}, {"date": "2026-12-04", "fii_buy": null, "fii_sell": null, "fii_net": -456.31, "dii_buy": null, "dii_sell": null, "dii_net": 743.19, "source": "Moneycontrol"}, {"date": "2026-12-07", "fii_buy": null, "fii_sell": null, "fii_net": 683.64, "dii_buy": null, "dii_sell": null, "dii_net": 3344.6, "source": "Moneycontrol"}, {"date": "2026-12-08", "fii_buy": null, "fii_sell": null, "fii_net": -10230.39, "dii_buy": null, "dii_sell": null, "dii_net": 14879.4, "source": "Moneycontrol"}, {"date": "2026-12-09", "fii_buy": null, "fii_sell": null, "fii_net": 3412.23, "dii_buy": null, "dii_sell": null, "dii_net": -654.44, "source": "Moneycontrol"}, {"date": "2026-12-10", "fii_buy": null, "fii_sell": null, "fii_net": 4985.56, "dii_buy": null, "dii_sell": null, "dii_net": 3944.39, "source": "Moneycontrol"}, {"date": "2026-12-11", "fii_buy": null, "fii_sell": null, "fii_net": -444.45, "dii_buy": null, "dii_sell": null, "dii_net": 1272.32, "source": "Moneycontrol"}, {"date": "2026-12-14", "fii_buy": 15806.22, "fii_sell": 14064.23, "fii_net": 1741.99, "dii_buy": 14303.37, "dii_sell": 13491.04, "dii_net": 812.33, "source": "NSE"}, {"date": "2026-12-15", "fii_buy": 16772.64, "fii_sell": 15704.44, "fii_net": 1068.2, "dii_buy": 11557.6, "dii_sell": 14033.55, "dii_net": -2475.95, "source": "NSE"}, {"date": "2026-12-16", "fii_buy": 15165.96, "fii_sell": 13181.55, "fii_net": 1984.41, "dii_buy": 16890.94, "dii_sell": 17317.3, "dii_net": -426.36, "source": "NSE"}, {"date": "2026-12-17", "fii_buy": 14220.8, "fii_sell": 12748.14, "fii_net": 1472.66, "dii_buy": 15790.01, "dii_sell": 14439.52, "dii_net": 1350.49, "source": "NSE"}, {"date": "2026-12-18", "fii_buy": 34773.36, "fii_sell": 30647.19, "fii_net": 4126.17, "dii_buy": 22763.41, "dii_sell": 22914.2, "dii_net": -150.79, "source": "NSE"}], "fiifo": [["2025-11-17", 2630, 2557, 73, 17596, 18521, -925, 1532571, 1538107, -5536, 32438, 32571, -133], ["2025-11-18", 2566, 2450, 117, 17217, 19657, -2440, 2697383, 2689464, 7919, 40052, 40212, -160], ["2025-11-19", 2682, 2445, 237, 21557, 20375, 1182, 963466, 970913, -7447, 48228, 48036, 192], ["2025-11-20", 5735, 5331, 405, 140518, 139853, 666, 1093923, 1081682, 12241, 53744, 52898, 847], ["2025-11-21", 10202, 11024, -822, 154812, 155372, -560, 1577904, 1561171, 16733, 55019, 54395, 624], ["2025-11-24", 11853, 10287, 1566, 125254, 119084, 6169, 1986246, 1992155, -5909, 38687, 42420, -3733], ["2025-11-25", 7987, 10303, -2316, 34500, 34367, 132, 4377122, 4376075, 1047, 13449, 13896, -447], ["2025-11-26", 4225, 3435, 790, 18862, 17084, 1779, 904203, 911062, -6859, 16435, 17067, -632], ["2025-11-27", 3091, 2345, 747, 14804, 17418, -2614, 1103970, 1094706, 9264, 15950, 16660, -710], ["2025-11-28", 1623, 1674, -51, 13129, 13477, -349, 1123395, 1118291, 5104, 13464, 13793, -329], ["2025-12-01", 2400, 2292, 108, 13758, 14221, -463, 1681968, 1680420, 1548, 17632, 17931, -300], ["2025-12-02", 1843, 4308, -2465, 18640, 15009, 3631, 2965361, 2955135, 10226, 15974, 15904, 70], ["2025-12-03", 2871, 5504, -2633, 17072, 19665, -2592, 880651, 872296, 8354, 22323, 22204, 119], ["2025-12-04", 1262, 3060, -1798, 16492, 14600, 1893, 939269, 944879, -5609, 18098, 18468, -370], ["2025-12-05", 2378, 2143, 235, 18832, 17426, 1406, 1621403, 1618102, 3301, 22783, 24301, -1518], ["2025-12-08", 2106, 5548, -3442, 19042, 20375, -1333, 2043032, 2053876, -10844, 28038, 26919, 1119], ["2025-12-09", 3158, 3917, -759, 20533, 19169, 1364, 4150136, 4108881, 41255, 27585, 27631, -46], ["2025-12-10", 2194, 3318, -1124, 17876, 18667, -791, 1058973, 1056546, 2426, 23826, 24714, -888], ["2025-12-11", 3109, 2818, 291, 18632, 15876, 2756, 1210158, 1220244, -10087, 26170, 26090, 80], ["2025-12-12", 1882, 2539, -658, 16873, 16135, 738, 1397319, 1390953, 6366, 28117, 27943, 175], ["2025-12-15", 2237, 1762, 475, 14212, 16509, -2297, 1687746, 1694502, -6756, 25403, 25941, -538], ["2025-12-16", 1671, 3438, -1767, 19092, 22333, -3241, 2508922, 2498132, 10790, 28860, 29377, -517], ["2025-12-17", 1354, 2863, -1509, 16984, 17820, -836, 758523, 763303, -4780, 31140, 30815, 325], ["2025-12-18", 2083, 2212, -129, 26775, 24521, 2254, 1003495, 1005579, -2084, 35264, 35544, -280], ["2025-12-19", 2808, 1546, 1261, 29006, 25355, 3652, 1198519, 1197287, 1232, 39081, 39810, -728], ["2025-12-22", 4172, 1496, 2676, 32699, 31557, 1142, 1087608, 1084346, 3262, 47759, 47818, -59], ["2025-12-23", 3758, 1660, 2098, 58767, 56920, 1847, 2131935, 2137142, -5206, 44978, 43635, 1343], ["2025-12-24", 3633, 2601, 1032, 129750, 128871, 879, 821910, 823517, -1607, 51244, 50337, 907], ["2025-12-26", 8980, 10110, -1131, 127899, 126733, 1166, 1046828, 1038980, 7848, 43967, 43848, 119], ["2025-12-29", 11334, 13041, -1708, 81229, 81733, -504, 1681075, 1683061, -1986, 39494, 41210, -1716], ["2025-12-30", 10684, 11470, -787, 40736, 36118, 4618, 3435556, 3420964, 14592, 17116, 16714, 403], ["2025-12-31", 1890, 2178, -288, 19149, 16234, 2914, 759830, 754432, 5397, 19072, 19512, -440], ["2026-01-01", 1101, 757, 344, 9393, 9959, -566, 558339, 561079, -2740, 4797, 5152, -355], ["2026-01-02", 3865, 1506, 2359, 19757, 19514, 243, 1047347, 1049454, -2107, 22331, 21956, 376], ["2026-01-05", 3142, 2741, 401, 21356, 23924, -2568, 1937938, 1939797, -1858, 29283, 29470, -188], ["2026-01-06", 2806, 2750, 56, 23582, 24638, -1057, 2680435, 2675970, 4465, 29406, 29613, -207], ["2026-01-07", 1863, 3313, -1450, 22117, 23190, -1073, 889341, 890840, -1499, 27462, 27678, -216], ["2026-01-08", 2985, 8270, -5285, 23468, 26738, -3270, 1302742, 1313931, -11189, 34070, 33375, 694], ["2026-01-09", 3034, 6230, -3195, 24326, 23440, 886, 1893237, 1878694, 14543, 31920, 31796, 124], ["2026-01-12", 4254, 5482, -1228, 22959, 22068, 891, 2950179, 2950145, 34, 34303, 33695, 608], ["2026-01-13", 3111, 3816, -705, 20840, 23120, -2280, 4737605, 4745669, -8065, 35830, 35740, 90], ["2026-01-14", 2922, 3154, -232, 23460, 23068, 392, 1017257, 1022269, -5012, 39540, 38681, 858], ["2026-01-16", 4665, 3140, 1525, 31161, 30876, 285, 1931266, 1914093, 17173, 48982, 48965, 18], ["2026-01-19", 3431, 3910, -479, 28581, 30328, -1747, 2253512, 2261219, -7706, 54178, 55365, -1187], ["2026-01-20", 4192, 5651, -1460, 31207, 31466, -259, 3623456, 3637561, -14105, 58350, 57381, 969], ["2026-01-21", 8452, 9021, -569, 138338, 136828, 1511, 1860872, 1870777, -9905, 72860, 73025, -165], ["2026-01-22", 12607, 14565, -1958, 177869, 175418, 2451, 1822969, 1823952, -983, 52999, 54083, -1083], ["2026-01-23", 13428, 15358, -1929, 134710, 134670, 40, 2298580, 2276920, 21660, 51918, 51749, 169], ["2026-01-27", 12285, 15283, -2998, 61498, 54939, 6559, 5185971, 5186755, -784, 19039, 22640, -3601], ["2026-01-28", 3851, 3670, 181, 25833, 26685, -852, 828678, 830366, -1688, 20431, 20543, -111], ["2026-01-29", 3140, 4903, -1763, 26165, 31876, -5711, 839803, 843814, -4011, 20711, 21244, -534], ["2026-01-30", 3436, 4790, -1354, 25517, 30456, -4939, 1092126, 1079966, 12160, 22045, 22225, -180], ["2026-02-01", 3720, 5285, -1565, 10887, 12692, -1805, 2080026, 2090318, -10292, 9897, 9237, 660], ["2026-02-02", 7222, 6335, 886, 32515, 31279, 1236, 2474165, 2470113, 4051, 27747, 28176, -429], ["2026-02-03", 14195, 7375, 6819, 41057, 36347, 4709, 4454033, 4473677, -19645, 31384, 31646, -262], ["2026-02-04", 4646, 2873, 1772, 29304, 28678, 626, 865297, 870193, -4896, 31838, 31597, 241], ["2026-02-05", 3742, 3204, 538, 20995, 23516, -2521, 902832, 893423, 9410, 24451, 24996, -546], ["2026-02-06", 2050, 3106, -1056, 21261, 23092, -1831, 1729705, 1719062, 10643, 28988, 29108, -120], ["2026-02-09", 2581, 1819, 763, 23130, 22688, 442, 1493110, 1488819, 4292, 29654, 30138, -484], ["2026-02-10", 4011, 1917, 2094, 19246, 20566, -1320, 2818998, 2839982, -20984, 34732, 35576, -844], ["2026-02-11", 2540, 2294, 246, 22308, 23069, -761, 750937, 758210, -7273, 34902, 36408, -1506], ["2026-02-12", 2724, 2861, -137, 23658, 24732, -1074, 888404, 889092, -687, 42783, 43735, -952], ["2026-02-13", 1934, 4390, -2455, 22705, 25978, -3273, 1420294, 1391317, 28977, 45658, 45377, 281], ["2026-02-16", 2795, 2357, 438, 20282, 20247, 35, 1884883, 1892939, -8056, 38925, 39281, -356], ["2026-02-17", 2631, 1936, 695, 22586, 24513, -1927, 3698754, 3721072, -22319, 47451, 47005, 446], ["2026-02-18", 4087, 2884, 1203, 44420, 44077, 343, 967046, 972250, -5204, 48678, 48805, -126], ["2026-02-19", 5312, 5898, -587, 148918, 150949, -2030, 1400861, 1397179, 3682, 56446, 55374, 1072], ["2026-02-20", 10854, 10158, 696, 162516, 157400, 5117, 1969908, 1962350, 7558, 50089, 49601, 488], ["2026-02-23", 15316, 14630, 687, 117695, 114713, 2982, 2284402, 2282196, 2206, 43722, 44009, -287], ["2026-02-24", 7142, 10435, -3293, 39901, 39544, 357, 4992943, 5019091, -26148, 13822, 15424, -1602], ["2026-02-25", 2563, 2295, 268, 22066, 20708, 1358, 1059354, 1063474, -4120, 18971, 18640, 331], ["2026-02-26", 1874, 1626, 248, 20270, 20594, -324, 1166201, 1168318, -2116, 17360, 17191, 169], ["2026-02-27", 1653, 5236, -3583, 22221, 24748, -2527, 1802724, 1787851, 14873, 15305, 15830, -525], ["2026-03-02", 3119, 6434, -3315, 25079, 24557, 521, 4710854, 4734376, -23523, 20477, 20284, 192], ["2026-03-04", 4781, 7985, -3203, 27709, 29099, -1390, 940546, 947483, -6937, 22017, 21724, 293], ["2026-03-05", 5178, 4878, 300, 24620, 25488, -868, 1122042, 1126320, -4277, 23368, 23797, -429], ["2026-03-06", 3291, 5356, -2066, 23201, 24564, -1363, 1413636, 1407835, 5802, 9562, 9138, 424], ["2026-03-09", 7177, 10250, -3073, 25884, 23866, 2018, 1642098, 1649039, -6941, 20134, 20135, 0], ["2026-03-10", 5366, 4259, 1107, 24132, 23704, 428, 4049078, 4079579, -30501, 13983, 14189, -206], ["2026-03-11", 3436, 6471, -3034, 20172, 21882, -1710, 855092, 858049, -2957, 19104, 19669, -565], ["2026-03-12", 3806, 6914, -3108, 22218, 22381, -164, 892514, 903838, -11325, 20740, 20816, -76], ["2026-03-13", 6202, 11402, -5200, 22856, 23814, -958, 1229742, 1230686, -945, 22369, 22672, -304], ["2026-03-16", 7148, 5364, 1784, 23546, 22990, 556, 2246942, 2249722, -2780, 22431, 22880, -449], ["2026-03-17", 4864, 3617, 1247, 21589, 22284, -695, 4396884, 4402536, -5652, 22718, 22904, -186], ["2026-03-18", 5208, 2850, 2358, 19973, 22216, -2244, 759967, 763752, -3785, 24983, 25133, -150], ["2026-03-19", 6738, 7208, -471, 23249, 30233, -6984, 956051, 957144, -1093, 28717, 28320, 397], ["2026-03-20", 5824, 6647, -824, 28399, 27963, 436, 1157720, 1157947, -226, 30701, 30963, -263], ["2026-03-23", 6607, 8027, -1420, 29454, 29351, 103, 1368427, 1369059, -631, 30102, 31072, -970], ["2026-03-24", 10740, 11512, -772, 152747, 153005, -258, 4585000, 4615103, -30102, 31644, 32187, -544], ["2026-03-25", 11215, 9614, 1602, 178399, 178423, -24, 709830, 706884, 2946, 29138, 27997, 1142], ["2026-03-27", 18834, 25164, -6330, 127605, 131024, -3418, 1085294, 1081656, 3638, 27899, 31066, -3166], ["2026-03-30", 14618, 20619, -6001, 43279, 39055, 4223, 3958219, 3966947, -8728, 9714, 11169, -1455], ["2026-04-01", 5079, 5158, -78, 23167, 19968, 3199, 611507, 615967, -4460, 10278, 10369, -91], ["2026-04-02", 5259, 5724, -465, 22900, 21477, 1424, 811842, 816564, -4722, 11180, 10270, 910], ["2026-04-06", 3613, 3658, -45, 20713, 19819, 894, 1349221, 1348181, 1040, 15164, 14125, 1040], ["2026-04-07", 4983, 3635, 1348, 19991, 20572, -580, 3605579, 3604548, 1031, 11454, 11242, 212], ["2026-04-08", 7872, 2799, 5073, 34010, 31488, 2522, 569466, 572629, -3163, 17584, 17564, 20], ["2026-04-09", 2434, 2518, -84, 21874, 21998, -124, 704946, 702626, 2320, 17873, 18331, -458], ["2026-04-10", 5691, 2253, 3438, 22881, 22478, 403, 1059181, 1052163, 7018, 18582, 19468, -886], ["2026-04-13", 2227, 2574, -346, 19968, 23294, -3326, 3073763, 3108489, -34726, 16421, 16881, -460], ["2026-04-15", 4029, 2787, 1243, 25350, 25444, -94, 495064, 499518, -4453, 18787, 19694, -908], ["2026-04-16", 2477, 2211, 266, 24499, 26142, -1643, 676924, 677888, -964, 23485, 24003, -518], ["2026-04-17", 2477, 1199, 1278, 25658, 24658, 1000, 738000, 733795, 4205, 25960, 27145, -1185], ["2026-04-20", 2563, 2404, 159, 22727, 23409, -683, 1317291, 1327511, -10220, 26045, 26675, -631], ["2026-04-21", 3914, 1350, 2565, 24373, 22816, 1557, 2575707, 2599179, -23472, 27348, 26814, 535], ["2026-04-22", 1979, 3499, -1520, 35708, 39377, -3669, 505629, 510951, -5321, 34949, 35782, -833], ["2026-04-23", 6467, 7736, -1268, 157584, 161340, -3756, 617004, 618314, -1310, 36561, 35123, 1438], ["2026-04-24", 8509, 10613, -2104, 167438, 168482, -1044, 775497, 770086, 5411, 37501, 41329, -3828], ["2026-04-27", 12135, 12456, -321, 121677, 120184, 1493, 1440501, 1446680, -6180, 36236, 37308, -1073], ["2026-04-28", 6556, 9650, -3094, 39924, 42987, -3064, 3945022, 3957896, -12874, 14704, 15488, -784], ["2026-04-29", 2607, 2676, -69, 21593, 21253, 341, 579944, 583823, -3879, 19909, 20216, -307], ["2026-04-30", 2351, 4449, -2098, 23110, 24643, -1533, 797967, 794439, 3529, 18797, 18893, -96], ["2026-05-04", 1886, 3157, -1271, 24352, 23525, 826, 1939940, 1935305, 4636, 18978, 19954, -976], ["2026-05-05", 1234, 2105, -872, 20392, 21066, -675, 3676613, 3703779, -27166, 17873, 18255, -382], ["2026-05-06", 3827, 3192, 635, 26479, 25749, 730, 852163, 853473, -1310, 27451, 27473, -21], ["2026-05-07", 1986, 2164, -177, 21823, 24555, -2732, 739955, 747239, -7284, 23248, 23254, -6], ["2026-05-08", 1380, 3658, -2278, 21163, 25354, -4191, 905592, 902624, 2968, 25144, 25871, -727], ["2026-05-11", 2252, 3938, -1685, 22023, 23241, -1217, 1351538, 1354718, -3180, 28621, 28939, -318], ["2026-05-12", 2623, 5131, -2508, 21356, 22007, -651, 2842619, 2848379, -5760, 29243, 29127, 115], ["2026-05-13", 2767, 2895, -128, 24810, 22731, 2079, 651824, 657577, -5752, 31544, 31122, 423], ["2026-05-14", 4564, 2652, 1913, 23471, 23084, 387, 727978, 734635, -6657, 36204, 37957, -1753], ["2026-05-15", 4188, 2795, 1393, 20742, 21940, -1198, 1124260, 1126394, -2133, 34494, 34526, -32], ["2026-05-18", 4365, 3363, 1002, 21917, 22496, -579, 1608004, 1600256, 7747, 40302, 40501, -199], ["2026-05-19", 2049, 3048, -999, 24094, 25972, -1879, 3184215, 3211466, -27251, 44532, 44446, 86], ["2026-05-20", 1956, 2921, -965, 34990, 35920, -930, 706114, 716249, -10135, 48316, 48635, -319], ["2026-05-21", 5601, 6950, -1349, 159884, 159742, 143, 804019, 803333, 686, 52114, 51254, 860], ["2026-05-22", 11535, 10545, 989, 169458, 164984, 4474, 891074, 879018, 12055, 52767, 52403, 364], ["2026-05-25", 9721, 8125, 1595, 118081, 115597, 2484, 1297756, 1285074, 12682, 39364, 39174, 190], ["2026-05-26", 5099, 8362, -3264, 38003, 36623, 1380, 3440545, 3478563, -38018, 15305, 17327, -2022], ["2026-05-27", 1260, 2852, -1592, 18955, 19659, -704, 554683, 555013, -331, 16071, 16577, -506], ["2026-05-29", 1657, 7656, -5999, 45944, 47074, -1130, 1094401, 1099773, -5371, 20422, 21683, -1261], ["2026-06-01", 1699, 5105, -3407, 19513, 20046, -533, 1454787, 1446979, 7808, 18025, 18440, -415], ["2026-06-02", 3125, 4166, -1041, 27614, 22402, 5212, 3756939, 3775092, -18153, 22071, 21264, 807], ["2026-06-03", 4699, 9119, -4420, 22280, 24014, -1734, 880165, 868753, 11412, 24952, 24345, 608], ["2026-06-04", 3053, 3851, -798, 17752, 17979, -227, 716384, 723226, -6842, 19325, 19140, 184], ["2026-06-05", 3150, 3621, -471, 17800, 17179, 620, 1334790, 1332594, 2196, 24855, 25391, -536], ["2026-06-08", 1460, 2975, -1515, 14698, 14677, 21, 1278741, 1278620, 121, 13241, 13311, -71], ["2026-06-09", 2411, 2226, 186, 18904, 16031, 2874, 2706514, 2696076, 10438, 18190, 18210, -20], ["2026-06-10", 2300, 1504, 796, 16945, 18048, -1102, 570615, 571270, -655, 26350, 25993, 357], ["2026-06-11", 2982, 2201, 781, 15270, 16209, -939, 687055, 689064, -2008, 24854, 25302, -448], ["2026-06-12", 7207, 3604, 3603, 23009, 19168, 3841, 1253977, 1240995, 12982, 31948, 31919, 29], ["2026-06-15", 3098, 2769, 329, 22591, 22564, 27, 1411385, 1416831, -5447, 33587, 34099, -513], ["2026-06-16", 3516, 1733, 1783, 14967, 16694, -1727, 2396288, 2435195, -38907, 30846, 30878, -32], ["2026-06-17", 2642, 1894, 748, 17774, 18181, -408, 439581, 445303, -5722, 34351, 34958, -608], ["2026-06-18", 1810, 1301, 508, 18804, 20539, -1735, 627225, 621379, 5846, 38031, 37762, 269], ["2026-06-19", 1850, 2642, -792, 26385, 29731, -3346, 954691, 953338, 1353, 38539, 37815, 723], ["2026-06-22", 1966, 1368, 598, 17466, 18891, -1426, 988298, 984957, 3341, 39468, 39701, -233], ["2026-06-23", 2170, 3107, -937, 29157, 30238, -1081, 3648063, 3635583, 12480, 26489, 26091, 398], ["2026-06-24", 10742, 10787, -46, 164378, 163285, 1093, 698895, 713372, -14478, 29078, 28323, 755], ["2026-06-25", 14485, 13674, 811, 180432, 180244, 188, 870415, 866129, 4286, 31948, 31170, 779], ["2026-06-29", 13472, 15272, -1800, 133743, 131400, 2343, 1567767, 1561300, 6467, 67565, 69351, -1786], ["2026-06-30", 8315, 15127, -6812, 36596, 38172, -1576, 3878440, 3888980, -10539, 16364, 17707, -1343], ["2026-07-01", 1365, 1951, -586, 17006, 17498, -492, 516735, 523473, -6738, 13937, 14780, -843], ["2026-07-02", 2247, 1775, 472, 20188, 18762, 1427, 620414, 627057, -6643, 14803, 14241, 562], ["2026-07-03", 2162, 1228, 934, 20006, 19506, 500, 784761, 780362, 4399, 20234, 20712, -478], ["2026-07-06", 2781, 1242, 1539, 16920, 15467, 1453, 1139736, 1136143, 3593, 20413, 21084, -671], ["2026-07-07", 1636, 1245, 391, 21053, 19920, 1133, 2849983, 2890159, -40176, 24339, 24185, 154], ["2026-07-08", 2569, 7375, -4807, 28190, 29764, -1574, 908247, 906776, 1471, 37353, 35865, 1488], ["2026-07-09", 2299, 1918, 381, 20547, 19267, 1280, 735854, 735604, 250, 26628, 26438, 190], ["2026-07-10", 3098, 1187, 1911, 20472, 17169, 3303, 894444, 896294, -1850, 16310, 16970, -660], ["2026-07-13", 1850, 1926, -76, 18741, 19689, -948, 1557648, 1555058, 2590, 19130, 19217, -87], ["2026-07-14", 1256, 2992, -1736, 20004, 25268, -5264, 2477561, 2525129, -47568, 18471, 18653, -182], ["2026-07-15", 2000, 1560, 441, 19033, 20897, -1864, 626410, 634071, -7662, 20923, 21379, -456], ["2026-07-16", 3596, 1602, 1994, 21171, 19862, 1308, 563824, 564095, -270, 22440, 22886, -446], ["2026-07-17", 7502, 2109, 5393, 25863, 24946, 917, 1023115, 1015040, 8075, 27894, 27752, 142], ["2026-07-20", 2374, 3006, -632, 23001, 22555, 446, 1267377, 1277322, -9944, 34850, 34619, 231], ["2026-07-21", 749, 2236, -1487, 23576, 25266, -1690, 2156521, 2226859, -70338, 24385, 24724, -339], ["2026-07-22", 1670, 5277, -3607, 29838, 30818, -980, 530499, 537418, -6919, 28337, 28775, -438], ["2026-07-23", 7916, 9756, -1840, 151259, 149077, 2181, 693799, 704023, -10224, 37766, 36420, 1346], ["2026-07-24", 9916, 11117, -1202, 167289, 165173, 2116, 1207679, 1200574, 7105, 42840, 44273, -1433], ["2026-07-27", 8731, 8105, 626, 119932, 114616, 5316, 1478209, 1481958, -3749, 43542, 44344, -802], ["2026-07-28", 8351, 10952, -2601, 40450, 37676, 2774, 2896408, 2927193, -30784, 18106, 18521, -414], ["2026-07-29", 3370, 1659, 1711, 22998, 19735, 3263, 453549, 446654, 6896, 19172, 18861, 311], ["2026-07-30", 3008, 1709, 1300, 18392, 18628, -237, 612200, 620608, -8408, 17400, 17577, -177], ["2026-07-31", 2820, 669, 2150, 23200, 21253, 1947, 840763, 840314, 449, 18720, 18777, -57], ["2026-08-03", 4841, 1223, 3618, 20000, 20307, -307, 1089236, 1083422, 5814, 21037, 21221, -184], ["2026-08-04", 928, 1428, -500, 16037, 17207, -1169, 2688662, 2670316, 18345, 17763, 17496, 267], ["2026-08-05", 1188, 2011, -823, 17460, 17411, 48, 703891, 717574, -13683, 19612, 19590, 22], ["2026-08-06", 3112, 858, 2254, 17654, 17412, 242, 496795, 498026, -1232, 22580, 22754, -174], ["2026-08-07", 697, 1516, -818, 17605, 17746, -140, 658001, 661222, -3221, 29177, 30342, -1164], ["2026-08-10", 687, 1041, -354, 15971, 16568, -597, 966048, 962123, 3925, 20962, 21393, -431], ["2026-08-11", 688, 1335, -647, 14102, 15022, -921, 1682865, 1707639, -24774, 17773, 18425, -652], ["2026-08-12", 1746, 3130, -1384, 19028, 17980, 1048, 615411, 618181, -2770, 22840, 23146, -306], ["2026-08-13", 737, 1306, -570, 14131, 13770, 361, 553791, 567330, -13538, 19160, 19563, -403], ["2026-08-14", 712, 2027, -1315, 13935, 14109, -174, 776055, 770466, 5589, 22502, 23035, -532], ["2026-08-17", 966, 1751, -785, 12976, 12829, 147, 1263946, 1255524, 8423, 21598, 22027, -429], ["2026-08-18", 1230, 3259, -2029, 17969, 19722, -1753, 2061620, 2085783, -24163, 25804, 26945, -1141], ["2026-08-19", 1432, 3925, -2493, 26817, 26370, 447, 520636, 539762, -19126, 29191, 30288, -1097], ["2026-08-20", 7216, 7579, -363, 151520, 148277, 3243, 601301, 603762, -2460, 29655, 29470, 185], ["2026-08-21", 7834, 7471, 364, 153411, 152552, 858, 607905, 607067, 838, 35434, 35639, -205], ["2026-08-24", 11541, 13106, -1565, 105380, 105176, 205, 1326860, 1304846, 22015, 44831, 45878, -1048], ["2026-08-25", 7379, 8929, -1550, 34979, 31495, 3483, 2802026, 2786088, 15938, 14229, 15174, -945], ["2026-08-26", 1628, 1886, -258, 15309, 17822, -2512, 521725, 526073, -4347, 14459, 15497, -1038], ["2026-08-27", 1330, 3201, -1871, 14921, 16636, -1715, 598384, 591498, 6886, 15128, 15770, -642], ["2026-08-28", 859, 1633, -774, 13445, 13296, 148, 874291, 873992, 299, 13809, 13708, 101], ["2026-08-31", 1905, 2942, -1037, 24474, 23280, 1194, 1385832, 1391493, -5661, 24207, 25321, -1115], ["2026-09-01", 2471, 4498, -2028, 14462, 15788, -1325, 2902142, 2927053, -24911, 30345, 30387, -42], ["2026-09-02", 2444, 3561, -1117, 19129, 16525, 2604, 569841, 583693, -13852, 32235, 32773, -537], ["2026-09-03", 2172, 3098, -926, 14843, 13723, 1121, 713352, 706166, 7186, 27894, 27674, 221], ["2026-09-04", 1107, 1230, -123, 15950, 15014, 936, 871378, 881282, -9903, 27979, 27913, 66], ["2026-09-07", 1476, 3738, -2262, 11727, 13361, -1634, 1171525, 1161873, 9651, 28428, 27925, 502], ["2026-09-08", 1347, 3170, -1823, 12609, 13037, -428, 2139691, 2121738, 17953, 30269, 30118, 151], ["2026-09-09", 2087, 4345, -2258, 16238, 17571, -1333, 697933, 702673, -4740, 41483, 40875, 608], ["2026-09-10", 1253, 2111, -857, 10775, 12404, -1629, 599450, 595317, 4132, 31839, 31835, 5], ["2026-09-11", 2428, 2878, -450, 15451, 16508, -1056, 1462021, 1457585, 4435, 41112, 41110, 2], ["2026-09-15", 3762, 4718, -956, 20108, 22160, -2052, 2733979, 2753831, -19851, 42536, 43428, -892], ["2026-09-16", 1953, 1480, 474, 15592, 13303, 2289, 697115, 708600, -11486, 36558, 37139, -581], ["2026-09-17", 1157, 1457, -300, 14821, 14313, 508, 790448, 784915, 5532, 38481, 39031, -549], ["2026-09-18", 1511, 1246, 264, 16326, 18524, -2198, 833775, 829370, 4405, 43195, 42738, 457], ["2026-09-21", 1816, 2144, -328, 13877, 13861, 16, 855569, 852979, 2590, 41899, 42253, -354], ["2026-09-22", 3621, 5524, -1903, 20670, 20330, 340, 1993112, 2016326, -23214, 44940, 44436, 503], ["2026-09-23", 2594, 1915, 679, 29112, 28763, 349, 528772, 532678, -3906, 44821, 44879, -58], ["2026-09-24", 7113, 8899, -1786, 128457, 130394, -1937, 903739, 893939, 9800, 59206, 59203, 2], ["2026-09-25", 10090, 10530, -439, 152964, 152279, 686, 965642, 963830, 1813, 51627, 52328, -701], ["2026-09-28", 11800, 12970, -1170, 104670, 103625, 1045, 1398034, 1400695, -2660, 40525, 39397, 1128], ["2026-09-29", 12219, 13386, -1167, 41426, 36082, 5344, 2788538, 2828196, -39657, 18463, 18056, 407], ["2026-09-30", 2516, 4807, -2292, 15641, 15956, -315, 694749, 698634, -3885, 17887, 18034, -147], ["2026-10-01", 3183, 7138, -3956, 21509, 18939, 2569, 1046349, 1041335, 5014, 21087, 20725, 363], ["2026-10-05", 2617, 1456, 1162, 18846, 16415, 2431, 1549993, 1552711, -2718, 20598, 21114, -516], ["2026-10-06", 2756, 1454, 1302, 17397, 14461, 2936, 2043032, 2054850, -11818, 18818, 19076, -258], ["2026-10-07", 2314, 2914, -600, 19140, 21117, -1978, 698974, 705110, -6136, 23606, 24965, -1359], ["2026-10-08", 1973, 3277, -1304, 21395, 20140, 1255, 866531, 853117, 13414, 23005, 23381, -376], ["2026-10-09", 3755, 1782, 1973, 17380, 13962, 3418, 1055908, 1068087, -12179, 25624, 26515, -890], ["2026-10-12", 1666, 2033, -367, 15410, 15111, 299, 1551920, 1545464, 6457, 21139, 21744, -605], ["2026-10-13", 2862, 1902, 960, 22829, 18270, 4560, 2946730, 2945686, 1044, 28388, 28355, 33], ["2026-10-14", 1427, 2528, -1101, 20202, 22277, -2075, 904813, 913440, -8627, 26305, 27055, -750], ["2026-10-15", 4522, 1970, 2552, 26159, 23623, 2536, 1121264, 1117908, 3357, 36154, 36362, -207], ["2026-10-16", 2556, 1531, 1025, 23323, 24011, -688, 1564539, 1563874, 665, 34059, 34170, -111], ["2026-10-19", 1467, 2561, -1095, 20869, 23098, -2229, 3212235, 3239844, -27609, 31974, 34090, -2116], ["2026-10-21", 4561, 4305, 256, 33355, 30807, 2549, 970578, 979737, -9159, 45889, 45606, 283], ["2026-10-22", 7778, 8184, -407, 143689, 142424, 1265, 1001919, 1008700, -6781, 40055, 40026, 29], ["2026-10-23", 12797, 12833, -36, 144668, 144481, 187, 1656747, 1644386, 12361, 51128, 48696, 2431], ["2026-10-26", 13148, 12703, 445, 109175, 104459, 4716, 2217727, 2225517, -7790, 52223, 53707, -1484], ["2026-10-27", 9130, 11979, -2849, 36284, 33124, 3161, 3788825, 3768566, 20259, 18905, 18521, 383], ["2026-10-28", 1922, 3985, -2063, 19280, 20080, -800, 742846, 756691, -13845, 21266, 22900, -1634], ["2026-10-29", 1626, 2049, -423, 18338, 16226, 2112, 742680, 735307, 7373, 20250, 20168, 81], ["2026-10-30", 1678, 2126, -448, 18271, 18559, -288, 1213926, 1208422, 5504, 24933, 25027, -94], ["2026-11-02", 3132, 2018, 1113, 22065, 18294, 3771, 1706754, 1696241, 10513, 29917, 29518, 399], ["2026-11-03", 6600, 1889, 4711, 22586, 19585, 3001, 3398095, 3400928, -2832, 34104, 33887, 217], ["2026-11-04", 5131, 2512, 2619, 20454, 20581, -127, 988191, 996044, -7853, 29024, 29422, -399], ["2026-11-05", 11126, 3242, 7884, 33162, 30226, 2936, 1142655, 1131194, 11461, 36873, 35702, 1171], ["2026-11-06", 10832, 4698, 6134, 26403, 27569, -1166, 2067139, 2060396, 6743, 39736, 39402, 334], ["2026-11-08", 110, 280, -170, 1251, 1466, -216, 324591, 327519, -2928, 2993, 3388, -395], ["2026-11-09", 4492, 2677, 1815, 16642, 19498, -2855, 4758774, 4748274, 10500, 23893, 25051, -1158], ["2026-11-11", 7898, 4561, 3337, 23625, 23901, -276, 913952, 924016, -10064, 30494, 31475, -981], ["2026-11-12", 5223, 1667, 3557, 20578, 20856, -278, 750710, 757421, -6711, 21337, 22945, -1608], ["2026-11-13", 1967, 3041, -1074, 19030, 20543, -1513, 1183680, 1184254, -573, 22135, 22235, -100], ["2026-11-16", 2352, 2480, -128, 19875, 20947, -1072, 1639124, 1647258, -8134, 23576, 24563, -987], ["2026-11-17", 3655, 5048, -1392, 33874, 33014, 860, 3838721, 3803582, 35139, 30457, 29907, 549], ["2026-11-18", 4050, 5037, -987, 134081, 135535, -1454, 861264, 873291, -12027, 29854, 30529, -675], ["2026-11-19", 8915, 8408, 507, 144207, 141860, 2347, 1056076, 1048092, 7983, 32194, 31995, 200], ["2026-11-20", 11345, 11715, -370, 115649, 114878, 770, 2101727, 2094961, 6766, 40607, 39406, 1200], ["2026-11-23", 9236, 12866, -3630, 36555, 42000, -5445, 4893447, 4852592, 40855, 17383, 17519, -136], ["2026-11-25", 5897, 4862, 1035, 23962, 20255, 3707, 933629, 945569, -11940, 22532, 22819, -287], ["2026-11-26", 1596, 2196, -600, 20594, 18693, 1902, 904809, 911811, -7002, 17976, 18709, -732], ["2026-11-27", 1213, 1999, -785, 17375, 19535, -2159, 1473272, 1464659, 8613, 16032, 16887, -855], ["2026-11-30", 2501, 1418, 1082, 28221, 25092, 3129, 1861801, 1870160, -8360, 21449, 21447, 2], ["2026-12-01", 2185, 1895, 290, 16361, 16144, 217, 4828996, 4754638, 74357, 17962, 18428, -467], ["2026-12-02", 993, 1888, -894, 15061, 15307, -246, 759417, 770621, -11204, 15160, 16172, -1012], ["2026-12-03", 1112, 1871, -759, 17297, 15109, 2187, 835078, 834946, 132, 16248, 15899, 349], ["2026-12-04", 3765, 2732, 1032, 18511, 17436, 1075, 1642864, 1649750, -6885, 19885, 20380, -495], ["2026-12-07", 1415, 1383, 33, 15116, 12887, 2229, 1712383, 1715942, -3559, 19859, 19701, 158], ["2026-12-08", 2634, 2277, 357, 18686, 18028, 658, 4654023, 4654898, -875, 21730, 21873, -143], ["2026-12-09", 993, 1181, -188, 15879, 15989, -110, 733015, 740192, -7177, 20456, 20276, 181], ["2026-12-10", 2266, 1737, 529, 13609, 17863, -4254, 789325, 801436, -12112, 18867, 19399, -532], ["2026-12-11", 2473, 2113, 361, 15290, 17524, -2234, 1566807, 1548427, 18380, 24130, 23586, 544], ["2026-12-14", 987, 1630, -643, 13873, 16297, -2424, 1893134, 1910261, -17127, 19074, 20682, -1607], ["2026-12-15", 1576, 1719, -143, 13713, 14529, -816, 4406314, 4410123, -3810, 21378, 22428, -1050], ["2026-12-16", 924, 2512, -1588, 14879, 17053, -2174, 765474, 776808, -11333, 24982, 26637, -1655], ["2026-12-17", 1187, 1603, -416, 16122, 16220, -98, 861592, 858999, 2593, 24391, 25335, -944], ["2026-12-18", 2270, 1715, 555, 20489, 18708, 1781, 1426455, 1431542, -5087, 31675, 31243, 432]], "events": [{"key": "Rules:2026-12-14:india_wpi_inflation", "ts": "2026-12-14T12:00+05:30", "region": "IN", "country": "India", "title": "India WPI inflation", "impact": "Medium", "category": "Inflation", "forecast": "", "previous": "12.29%", "actual": "11.92%", "source": "Rules", "approx": 0, "reminded": 1, "released": "2026-12-14T12:00+05:30", "actual_src": "PIB", "scheduled": "2026-12-14T12:00+05:30", "angle": ""}, {"key": "Rules:2026-12-14:india_cpi_inflation", "ts": "2026-12-14T16:00+05:30", "region": "IN", "country": "India", "title": "India CPI inflation", "impact": "High", "category": "Inflation", "forecast": "", "previous": "6.09%", "actual": "6.17%", "source": "Rules", "approx": 0, "reminded": 1, "released": "2026-12-14T16:00+05:30", "actual_src": "PIB", "scheduled": "2026-12-14T16:00+05:30", "angle": ""}, {"key": "Rules:2026-12-15:india_trade_balance", "ts": "2026-12-14T17:45:05+05:30", "region": "IN", "country": "India", "title": "India trade balance", "impact": "Medium", "category": "Trade", "forecast": "", "previous": "", "actual": "deficit $49.63 bn", "source": "Rules", "approx": 0, "reminded": 0, "released": "2026-12-14T17:45:05+05:30", "actual_src": "PIB", "scheduled": "2026-12-15T16:00+05:30", "angle": ""}, {"key": "RBI:2026-12-18:rbi_mpc_minutes", "ts": "2026-12-18T17:00+05:30", "region": "IN", "country": "India", "title": "RBI MPC minutes", "impact": "Medium", "category": "Central bank", "forecast": "", "previous": "", "actual": "", "source": "RBI", "approx": 0, "reminded": 0, "released": "2026-12-18T17:00+05:30", "actual_src": "RBI", "scheduled": "2026-12-18T17:00+05:30", "angle": ""}, {"key": "Rules:2026-12-18:india_forex_reserves", "ts": "2026-12-18T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "$698.59 bn", "actual": "$702.04 bn", "source": "Rules", "approx": 0, "reminded": 0, "released": "2026-12-18T17:00+05:30", "actual_src": "RBI", "scheduled": "2026-12-18T17:00+05:30", "angle": ""}, {"key": "Rules:2026-12-21:india_core_sector_output", "ts": "2026-12-21T16:00+05:30", "region": "IN", "country": "India", "title": "India core sector output", "impact": "Low", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2026-12-25:india_forex_reserves", "ts": "2026-12-25T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2026-12-28:india_iip_industrial_output_", "ts": "2026-12-28T16:00+05:30", "region": "IN", "country": "India", "title": "India IIP (industrial output)", "impact": "Medium", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2026-12-31:india_fiscal_deficit_cga_", "ts": "2026-12-31T16:00+05:30", "region": "IN", "country": "India", "title": "India fiscal deficit (CGA)", "impact": "Low", "category": "Fiscal", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-01:india_forex_reserves", "ts": "2027-01-01T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-01:india_gst_collections", "ts": "2027-01-01T17:00+05:30", "region": "IN", "country": "India", "title": "India GST collections", "impact": "Medium", "category": "Fiscal", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-04:hsbc_india_manufacturing_pmi", "ts": "2027-01-04T10:30+05:30", "region": "IN", "country": "India", "title": "HSBC India Manufacturing PMI", "impact": "Medium", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-06:hsbc_india_services_pmi", "ts": "2027-01-06T10:30+05:30", "region": "IN", "country": "India", "title": "HSBC India Services PMI", "impact": "Medium", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-08:india_forex_reserves", "ts": "2027-01-08T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-12:india_cpi_inflation", "ts": "2027-01-12T16:00+05:30", "region": "IN", "country": "India", "title": "India CPI inflation", "impact": "High", "category": "Inflation", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-14:india_wpi_inflation", "ts": "2027-01-14T12:00+05:30", "region": "IN", "country": "India", "title": "India WPI inflation", "impact": "Medium", "category": "Inflation", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-15:india_trade_balance", "ts": "2027-01-15T16:00+05:30", "region": "IN", "country": "India", "title": "India trade balance", "impact": "Medium", "category": "Trade", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-15:india_forex_reserves", "ts": "2027-01-15T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-20:india_core_sector_output", "ts": "2027-01-20T16:00+05:30", "region": "IN", "country": "India", "title": "India core sector output", "impact": "Low", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-22:india_forex_reserves", "ts": "2027-01-22T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Fed:2027-01-28:fomc_rate_decision", "ts": "2027-01-28T00:30+05:30", "region": "US", "country": "USA", "title": "FOMC rate decision", "impact": "High", "category": "Central bank", "forecast": "", "previous": "", "actual": null, "source": "Fed", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": "Rupee, FPI flows, bond yields; banks & IT"}, {"key": "Rules:2027-01-28:india_iip_industrial_output_", "ts": "2027-01-28T16:00+05:30", "region": "IN", "country": "India", "title": "India IIP (industrial output)", "impact": "Medium", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-29:india_fiscal_deficit_cga_", "ts": "2027-01-29T16:00+05:30", "region": "IN", "country": "India", "title": "India fiscal deficit (CGA)", "impact": "Low", "category": "Fiscal", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-01-29:india_forex_reserves", "ts": "2027-01-29T17:00+05:30", "region": "IN", "country": "India", "title": "India forex reserves", "impact": "Low", "category": "External", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-02-01:hsbc_india_manufacturing_pmi", "ts": "2027-02-01T10:30+05:30", "region": "IN", "country": "India", "title": "HSBC India Manufacturing PMI", "impact": "Medium", "category": "Growth", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-02-01:union_budget", "ts": "2027-02-01T11:00+05:30", "region": "IN", "country": "India", "title": "Union Budget", "impact": "High", "category": "Fiscal", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 0, "reminded": 0, "released": null, "actual_src": null, "angle": ""}, {"key": "Rules:2027-02-01:india_gst_collections", "ts": "2027-02-01T17:00+05:30", "region": "IN", "country": "India", "title": "India GST collections", "impact": "Medium", "category": "Fiscal", "forecast": "", "previous": "", "actual": null, "source": "Rules", "approx": 1, "reminded": 0, "released": null, "actual_src": null, "angle": ""}], "commentary": [{"source": "PIB", "kind": "data", "region": "IN", "title": "Minister of State for Commerce and Industry Shri Jitin Prasada Holds Bilateral Meeting with Morocco’s Minister Delegate for Foreign Trade", "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351788", "published": "2026-12-19T12:30:05+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Opening Remarks", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm", "published": "2026-12-18T21:30:00+05:30", "speaker": "Michelle W. Bowman (Vice Chair for Supervision)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "minutes", "region": "IN", "title": "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220", "published": "2026-12-18T17:00:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221", "published": "2026-12-18T17:00:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "press", "region": "EU", "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement", "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html", "published": "2026-12-17T19:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "policy", "region": "EU", "title": "Monetary policy decisions", "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html", "published": "2026-12-17T18:45:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm", "published": "2026-12-16T19:30:00+05:30", "speaker": "Bowman", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Introductory Remarks", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm", "published": "2026-12-15T17:30:00+05:30", "speaker": "Michelle W. Bowman (Vice Chair for Supervision)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "PIB", "kind": "data", "region": "IN", "title": "PRESS NOTE ON PERIODIC LABOUR FORCE SURVEY (PLFS) MONTHLY BULLETIN NOVEMBER, 2026", "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349810", "published": "2026-12-15T16:10:53+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "PIB", "kind": "data", "region": "IN", "title": "The cumulative exports (merchandise & services) during April-November 2026-27 are estimated at US$ 645.07 Billion, as compared to US$ 559.69 Billion in April-November 2025-26, an estimated growth of 15.26%", "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349456", "published": "2026-12-14T17:45:05+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "PIB", "kind": "data", "region": "IN", "title": "PRESS RELEASE OF CONSUMER PRICE INDEX ON BASE 2024=100 FOR NOVEMBER, 2026", "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348", "published": "2026-12-14T16:15:05+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "PIB", "kind": "data", "region": "IN", "title": "PROVISIONAL WHOLESALE PRICE INDEX, OUTPUT PRODUCER PRICE INDEX, AND TRIAL INPUT PRODUCER PRICE INDEX FOR THE MONTH OF NOVEMBER 2026, AND FINAL INDEX FOR THE MONTH OF SEPTEMBER 2026", "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349238", "published": "2026-12-14T12:15:05+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Cook, Continuous Improvement in Financial Stability Analysis", "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm", "published": "2026-12-12T00:45:00+05:30", "speaker": "Lisa D. Cook (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180", "published": "2026-12-11T17:00:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "RBI Podcast: From Paisa to Policy | Understanding Unified Lending Interface (ULI) -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1597", "published": "2026-12-11T11:00:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Developments in India’s Balance of Payments for the Month of October 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172", "published": "2026-12-10T17:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Frank Elderson: Interview with Milano Finanza", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html", "published": "2026-12-10T12:30:00+05:30", "speaker": "Frank Elderson", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "press", "region": "US", "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm", "published": "2026-12-10T00:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "policy", "region": "US", "title": "Federal Reserve issues FOMC statement", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "published": "2026-12-10T00:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy  Press Conference: December 4, 2026 (Friday) -", "link": "http://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596", "published": "2026-12-09T17:50:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Reserve Money and Money Supply for the fortnight ended on November 30, 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64157", "published": "2026-12-09T17:05:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Philip R. Lane: Interview with Le Monde", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html", "published": "2026-12-08T13:00:00+05:30", "speaker": "Philip R. Lane", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "A Supervisory Perspective on Innovation, Resilience and Public Trust - Keynote Address by Shri Swaminathan J, Deputy Governor, Reserve Bank of India, at the Microsoft Asia Financial Services AI Innovation and Regulatory Summit in Singapore on November 20, 2026 -", "link": "http://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1595", "published": "2026-12-07T15:20:00+05:30", "speaker": "Swaminathan J (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)", "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf", "published": "2026-12-04T18:30:00+05:30", "speaker": "Philip R. Lane", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64124", "published": "2026-12-04T17:00:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "press", "region": "IN", "title": "Statement on Developmental and Regulatory Policies December 4, 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64118", "published": "2026-12-04T10:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "policy", "region": "IN", "title": "Governor’s Statement, December 4, 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64117", "published": "2026-12-04T10:25:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "policy", "region": "IN", "title": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee  December 2 to 4, 2026", "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116", "published": "2026-12-04T10:20:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Philip R. Lane: Interview with Die Zeit", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html", "published": "2026-12-02T21:30:00+05:30", "speaker": "Philip R. Lane", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019", "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html", "published": "2026-12-02T20:30:00+05:30", "speaker": "Philip R. Lane", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Christine Lagarde: Why financial literacy matters for Europe’s future", "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html", "published": "2026-12-02T14:10:00+05:30", "speaker": "Christine Lagarde", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "India’s Debt Markets: Shaping the Next Chapter - Address by Shri Rohit Jain, Deputy Governor, Reserve Bank of India, at the FIMMDA Connect Event in Mumbai on December 1, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1594", "published": "2026-12-02T11:05:00+05:30", "speaker": "Rohit Jain (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Piero Cipollone: Interview with The Banker", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html", "published": "2026-12-01T13:30:00+05:30", "speaker": "Piero Cipollone", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament", "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html", "published": "2026-11-30T20:00:00+05:30", "speaker": "Christine Lagarde", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Piero Cipollone: Interview with The Asian Banker", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html", "published": "2026-11-30T15:30:00+05:30", "speaker": "Piero Cipollone", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "ECB", "kind": "speech", "region": "EU", "title": "Boris Vujčić: Interview with Kurier", "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html", "published": "2026-11-28T13:30:00+05:30", "speaker": "Boris Vujčić", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593", "published": "2026-11-27T12:20:00+05:30", "speaker": "Sanjay Malhotra (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm", "published": "2026-11-25T17:55:00+05:30", "speaker": "Michelle W. Bowman (Vice Chair for Supervision)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "press", "region": "US", "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm", "published": "2026-11-25T00:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Government Securities Market: Deepening Liquidity, Broadening Participation and Strengthening Resilience – the Expanding Role of Primary Dealers - Address by Shri Rohit Jain, Deputy Governor at the Primary Dealers’ Association of India (PDAI) Seminar 2026 on November 23, 2026 in Mumbai -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1592", "published": "2026-11-24T11:00:00+05:30", "speaker": "Rohit Jain (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Rebasing the Key Macro Series: From Better Measurement to Better Policy1 - Inaugural Address by Dr. Poonam Gupta, Deputy Governor, at the ‘Data Users Conference on the new series of GDP, CPI and IIP’, Organised by the Ministry of Statistics and Programme Implementation (MoSPI) in Mumbai on November 23, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1591", "published": "2026-11-23T12:45:00+05:30", "speaker": "Poonam Gupta (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Cook, The U.S. Economy in Global Context", "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm", "published": "2026-11-20T22:45:00+05:30", "speaker": "Lisa D. Cook (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Waller, Opening Remarks", "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm", "published": "2026-11-20T18:55:00+05:30", "speaker": "Christopher J. Waller (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks", "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm", "published": "2026-11-19T19:55:00+05:30", "speaker": "Jefferson", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "minutes", "region": "US", "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm", "published": "2026-11-19T00:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Barr, Investing in America’s Underserved Communities", "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm", "published": "2026-11-19T00:05:00+05:30", "speaker": "Michael S. Barr (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets", "link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm", "published": "2026-11-17T19:40:00+05:30", "speaker": "Christopher J. Waller (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Warsh, Opening Remarks", "link": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm", "published": "2026-11-16T22:30:00+05:30", "speaker": "Warsh", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence", "link": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm", "published": "2026-11-16T15:30:00+05:30", "speaker": "Michael S. Barr (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "The Customer at the Centre: Building a Responsible, Resilient and Sustainable Microfinance Sector - Keynote address[1] delivered by Shri Shirish Chandra Murmu, Deputy Governor, at MFIN event in Mumbai, on November 13, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1590", "published": "2026-11-15T16:05:00+05:30", "speaker": "Shirish Chandra Murmu (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Jefferson, New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy", "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm", "published": "2026-11-14T05:30:00+05:30", "speaker": "Philip N. Jefferson (Vice Chair)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "press", "region": "US", "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm", "published": "2026-11-12T23:15:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Barr, American Inequality and the Future of AI", "link": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm", "published": "2026-11-12T20:30:00+05:30", "speaker": "Michael S. Barr (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm", "published": "2026-11-11T02:00:00+05:30", "speaker": "Michelle W. Bowman (Vice Chair for Supervision)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism", "link": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm", "published": "2026-11-10T14:30:00+05:30", "speaker": "Christopher J. Waller (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "RBI Podcast: From Paisa to Policy | Understanding Central Bank Digital Currency -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1588", "published": "2026-11-06T16:20:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Leading Today, Building for Tomorrow - Special address by Shri Swaminathan J, Deputy Governor at the Leadership Conference of Indian Bank in Chennai on October 23, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1587", "published": "2026-11-03T15:50:00+05:30", "speaker": "Swaminathan J (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "policy", "region": "US", "title": "Federal Reserve issues FOMC statement", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm", "published": "2026-10-28T23:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Economic Resilience, Thinner Buffers, Emerging Risks Globally: Where Does India Stand?[1] - Address by Dr. Poonam Gupta, Deputy Governor, Reserve Bank of India, at the Business Standard BFSI Insight Summit -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1586", "published": "2026-10-28T16:40:00+05:30", "speaker": "Poonam Gupta (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Growth with Responsibility: The Next Balance Sheet - Special Address by Shri Swaminathan J, Deputy Governor, Reserve Bank of India at the FE Modern BFSI Summit 2026 in Mumbai on October 15, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1584", "published": "2026-10-21T17:05:00+05:30", "speaker": "Swaminathan J (Deputy Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Supervisory Modernization After Silicon Valley Bank", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm", "published": "2026-10-15T08:25:00+05:30", "speaker": "Michelle W. Bowman (Vice Chair for Supervision)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "press", "region": "US", "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026", "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm", "published": "2026-10-13T23:30:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy Press Conference: October 7, 2026 (Wednesday) -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1583", "published": "2026-10-10T18:05:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Waller, The Signaling Value of the Summary of Economic Projections", "link": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm", "published": "2026-10-08T14:00:00+05:30", "speaker": "Christopher J. Waller (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "Fed", "kind": "speech", "region": "US", "title": "Bowman, Modernizing the Regulatory and Supervisory Landscape", "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261006a.htm", "published": "2026-10-06T20:15:00+05:30", "speaker": "Bowman", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "Preserving Financial Stability in an Evolving World - Special Address by Shri Sanjay Malhotra, Governor, Reserve Bank of India, at the Fifth Kautilya Economic Conclave on October 3, 2026 -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1582", "published": "2026-10-03T13:50:00+05:30", "speaker": "Sanjay Malhotra (Governor)", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}, {"source": "RBI", "kind": "speech", "region": "IN", "title": "RBI Podcast: From Paisa to Policy | Priority Sector Lending Framework -", "link": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1589", "published": "2026-09-25T16:20:00+05:30", "speaker": "", "tone": null, "quote": null, "importance": 1, "summary": [], "ai": false}], "tone": {"RBI": [], "Fed": [], "ECB": []}, "data": [], "news": [{"source": "Business Standard", "title": "Trump's 50% auto tariff threat puts Canada-US trade deal in doubt", "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFY5TElqYlYtU0lZak5RWi1STW1sSkZaRHUyTDQyejgtN0ZQcDlHQ1hJMVJaYkY3Y1NVVUdnRUIyaGtMUFFWNUdURDlySTQ0SHJ3VmRjbllpTmxUYVRxNkt4TlZFa0RsZWt3TW5tNUlqZnR2d0N0Rm85bG11Q2VNMjZMbVdWTXRaR095Wm43eWxlYU5EWkRCUTlDMzZTcnZlVjZhblZmd2RIeURxd1NNYldqZFJLMEJTUDc5MFlvaThXa0d5LWE1T9IBzgFBVV95cUxPWGN0NDB4MG9FMHZOZV9yaXBBVHJKX19yRmp0WTh4c1RCT2EzTXNheDZMRThQREZKc09HbUZkSTZHNkZ0eVQ5UXVNckNaT3VFbjQ4Um40QVdjNlBWdTRqWTVjT29iaG1DRGJLVUMxdmo5cmFwbmhYN25jZExmX2VzVWdtSGhvR0UzNXg5bTBpY2pHNjdJQ3gzbWowSlNSX2dySzc3RjU2LWx4SGNacFlXQjcweTVRaE90OUxVRVdfcnBfVUcyTF9RYXlvQmNDdw?oc=5", "published": "2026-12-19T23:42:56+05:30"}, {"source": "Mint", "title": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean?", "link": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html", "published": "2026-12-19T23:05:06+05:30"}, {"source": "Business Today", "title": "GST-led consumption boom fading? Higher EMIs, sticky inflation could test India's demand recovery in 2027", "link": "https://www.businesstoday.in/latest/economy/story/gst-led-consumption-boom-fading-higher-emis-sticky-inflation-could-test-indias-demand-recovery-in-2027-574542-2026-12-19?utm_source=rssfeed", "published": "2026-12-19T22:15:08+05:30"}, {"source": "Moneycontrol", "title": "RBI governor asks banks to strengthen cybersecurity, ensure time-bound resolution of fraud complaints", "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa180c05zNUFPTTFfREVDX09tLXVfa09qczN4UkVSbHRtT3p2Vm1fR2s0MWxSdDI4cy1PdHozdWc4NFFEYmNkRWhNU3kwUHRwQ2tHcnIxck1QUmQ5Q29UMWlUX0NHQW1nY09hZUFrXzV3QUMtSlVlbHo3TlNMMWdDTEsxSkhrTTN1VW4yODBCcEhMZEpOZVNNMnd0SC1HODJTSWgyZ0JOcTdnYUVyQWtrVVlUVEItRGtDLXQ0RDhlQUxiN050ZTk3NmU2Y1pQNm5NMHl1Z1U0dm8wYmVFdkJ1QUoyeWg0ZS05a1BIMU1oWEE2TXdyaGfSAfsBQVVfeXFMT3FPRDFDS2U5R1JGR3ktcExLZ3RoNTA1bnpBTUNDUFZ1N0JCZHFJc2xuY3RlU0Zzc2lZbU9GWk94TXIyajAtLWE1bFlkSnhwZTJDczgyNEg1Nl84ODBXMmJHZWRwVXFiazZLYU1scTZrUU9BR1c3Q2FwTHhoQjltcWZwQ3lfdmZybEVzcm5qYUlyM2NXd0NDWE12ZmtvU2RDcWZoR3lUZkh2bEpBdU1uaHc0ekNOUW9NX3RkbGZyN0ozSUphclJMcktmeFZqenBSYmRxN2pndXFUUVJ3QnNzNTlaREEzZ0RsMTlXZDNfWUQyYm40cnBEdDEwNkE?oc=5", "published": "2026-12-19T20:47:09+05:30"}, {"source": "Business Standard", "title": "RBI governor flags need to reach people outside formal financial system", "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlpCVDdaMVhIU3h1cHJCVmN2dWRRaDRGUW5ITXpBeHpVZ2VQRk9tWnBuc2VsbzhhbldHQ0FpOE1ZeVF3ZmhweERMMTNPa09pQW9QOVlFWnRyUzRJcHo1b2RmN0dCR25wTm5NaE1LckxEYWtQWkVYcDlfbDN1NDk5aEV2bXFpQXdMV2ZMNXQ4MjhZZWJCb0R1WEp2TWtBZjZzakQ5WS1OMFNFMjZCZ0ZFbGVmU0pCS3V2dE5jYTYyWnZfNThaWWhPU01WVjZieDZrLXo5Yw?oc=5", "published": "2026-12-19T19:52:51+05:30"}, {"source": "Business Standard", "title": "RBI governor flags need to reach people outside formal financial system", "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlpCVDdaMVhIU3h1cHJCVmN2dWRRaDRGUW5ITXpBeHpVZ2VQRk9tWnBuc2VsbzhhbldHQ0FpOE1ZeVF3ZmhweERMMTNPa09pQW9QOVlFWnRyUzRJcHo1b2RmN0dCR25wTm5NaE1LckxEYWtQWkVYcDlfbDN1NDk5aEV2bXFpQXdMV2ZMNXQ4MjhZZWJCb0R1WEp2TWtBZjZzakQ5WS1OMFNFMjZCZ0ZFbGVmU0pCS3V2dE5jYTYyWnZfNThaWWhPU01WVjZieDZrLXo5Y9IB2gFBVV95cUxNLVpEZEZvVGVPOTNOaE8yZU56eTUzMXZ5U2g3XzF1MDBjb1FyYnNDZnBiWXI5T19OclVLRjAtc0xaVTRieWxjNVoyRWJaQktnUTNYcDVnLV9ibnhlUWhpczdpZzcyUER4cVVpTFg5RzQzcnQ3RjFJNWUtZjBUdzBhN1djUFlMdzhXZWFnSFVza2YxMjBxZ3MxMTVNVk1VZFpZcHotVkdGOEtXa0F3S3lhQV82bkpQcGVLWDVRS3JKV2lMdzV2N3p4R29iaGk4YjBEUmpCTENEbDFFZw?oc=5", "published": "2026-12-19T19:52:51+05:30"}, {"source": "Moneycontrol", "title": "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population", "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmE1XzI5aV9HZ2RUNHBSdFhzTk0zaXUwakE0RWhUWmFuTVZ1OXAwUm9tLTEwLUVGWUFiY29pdTd2X0ZlZ3ZxUHpkenFQMXJVS0lrYXd1UjZFRWNKa2JQaGdqTkpfZFUtd1Y5M21lcUtJUVlCR2hvTHQ5SENjckZ1NTc2a0tLRTBFQU5qb3ktb0VwUnVfc1h4WHpIVmVIUWJ5dUZnZ1NsRV9JSDZ5S09OTk05RGhJWW1zeHpjTGFsdlI3VGdNR3BpREhuMzJCMGhBZ1JfbGhHS2RYbDF5NExnUHgtTURXQzjSAewBQVVfeXFMUHhsYkdYSURqR21JQWM5WWNKRWZSZ2hrT2RHcVhZNVdfTlRmZzdLNmFSVjRsYkNxTWQtS3VubHBuUnBlM0VjVlRudFUyblZSNDQyS19XUkNMaWNHcUhQc1lqN2hXVzhqVWw2OUZYMWljOXNDR3llUkQyYl9Jd1pEb1pDSEMzdmZIdjBjTGpRZXJfc0Y2cGVHcTMwUDk0M3p6OVpXWkFjODZmM1V2cUlfYXRvTGlabjhiZzQzV29IU05SQWNZa2kwOTJPR09QamhCOUdYaFhTRmNSb0NiUWptX1VUM2JPd3NOcXdocFQ?oc=5", "published": "2026-12-19T18:09:58+05:30"}, {"source": "Financial Express", "title": "Fed’s Beth Hammack signals more rate hikes in 2027: What it could mean for job market", "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUUxraWdYaDdLTUFNXzBxU19Nb1MzYVNtakxGSkpFcEx0SmdGQnlscFUwb21ORTJpd3o1TlBrMy1WOG5tQk81TzN2OUdFam5LZ2VVUEIxaVk1M3ktaFBDMUhVaGtMOHVySnBHZHZIZkM1QkNfMDBHTkUtM28yUlhpV244NDd5UGpzdDJDNTU2ekpMV2JZbi01ZFpLOHQ5dGhQcFpXVF81YjEyMDliUzdPbmdZbFliSWJxTWxPa05FcFVRSEY0d2pCbnBxZzI2alFoSEhJME04aHVGaGNm0gHjAUFVX3lxTE5sTE5OQ1VkeWJyWmZ3dzE3WjVUYlBvT3pCVDJxSUxIX2syall2QUpHdC0zeFMxczZEeXR3dlZUbEh4UWhtY2FpVHJYSDdlMDM3c3BsdTJqcnA2cnpyaUs1eUs4Ukw5bTh4ZXE4VEZ0N1RoOEZBWTEzODhkVkxRWHcyMXNZYzRGdXZfVVd0bkFDdHVwVEczdmxGeWtvSVlpS1NKZE05dGFjb0VXc1hPMWYtREZkN1k2SEFJV0RTTFE1UUdxNHhDSW9wbzVhbkNrS041YXVoRkNqMTd6Tm1vWlZNMTQ0?oc=5", "published": "2026-12-19T17:22:09+05:30"}, {"source": "NDTV Profit", "title": "No Fed Rescue In 2027? Chris Wood Flags A Big Wall Street Trap", "link": "https://www.ndtvprofit.com/markets/no-fed-rescue-in-2027-chris-wood-flags-a-big-wall-street-trap-12487226#publisher=newsstand", "published": "2026-12-19T17:17:14+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: Prepay Your Home Loan Or Invest? The Maths After The Rate Hike", "link": "https://www.ndtvprofit.com/business/budget-2027-prepay-your-home-loan-or-invest-the-maths-after-the-rate-hike-12487112#publisher=newsstand", "published": "2026-12-19T17:04:48+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: Earning Under Rs 12 Lakh And Paying Zero Tax? Why This Budget Still Matters To You", "link": "https://www.ndtvprofit.com/business/budget-2027-earning-under-rs-12-lakh-and-paying-zero-tax-why-this-budget-still-matters-to-you-12486363#publisher=newsstand", "published": "2026-12-19T17:00:01+05:30"}, {"source": "BusinessLine", "title": "Budget 2027: Jobs, higher minimum wages should top priorities, says Mohandas Pai", "link": "https://www.thehindubusinessline.com/economy/budget-2027-jobs-higher-minimum-wages-should-top-priorities-says-mohandas-pai/article71834776.ece", "published": "2026-12-19T16:55:49+05:30"}, {"source": "Mint", "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027", "link": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html", "published": "2026-12-19T16:06:33+05:30"}, {"source": "BusinessLine", "title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says", "link": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece", "published": "2026-12-19T16:03:59+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: Rural Demand Is Cracking. Will MGNREGA And PM-Kisan Get A Bigger Cheque?", "link": "https://www.ndtvprofit.com/business/budget-2027-rural-demand-is-cracking-will-mgnrega-and-pm-kisan-get-a-bigger-cheque-12486579#publisher=newsstand", "published": "2026-12-19T15:18:07+05:30"}, {"source": "ET Markets", "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%", "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms", "published": "2026-12-19T15:02:09+05:30"}, {"source": "NDTV Profit", "title": "Explained: How Is Sustainable Aviation Fuel Different From ATF?", "link": "https://www.ndtvprofit.com/business/explained-how-is-sustainable-aviation-fuel-different-from-atf-12486615#publisher=newsstand", "published": "2026-12-19T14:47:10+05:30"}, {"source": "Business Standard", "title": "India trade wrap 2026: Record exports, rising imports, and tariff changes", "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcmpRc2NEdW51M0pDWFNYaXNFLWVVM2NSRE5LbFV0Y1VvYm1TbkNKVjBGczJDTm1ET2VTa0ZFcV9tR2NPVU9BWHV5RUtPdDl2UG82bmFEZ2xOUk9saGhLdkcweC1qbkNEVVZzWVRxMDMtZXkyUENfVjhRWVJTMjdjbXh6dDNkVEJfcVIxY0lQbFphTDNYMW16dzNxMkZYM04zd1RNX1BkOTQybGo2T2xETVcwMklXZ3hBVGp5dzRYNFd5NElKd244aHhhbnJVUFR2NWxR0gHYAUFVX3lxTE9CWkFxQWF2QXVlSUVkS0J4NTB6RXBKMzV2cFVERGFaQUNMc2hacVM3cTFqU2xQTzRvTWJmN3VTUnRDZEhSZHZ3TWR1LVRlSHBwcDBkMHdJYjYtVnNGY0szczFqRkI1b0dSZi1uWTlBT3BRNDJUdUNtM1ZYRElmSVk5NWNOYXJzVHdDRmZSNk5nN05xanpsY3ByYXRUakNQUGw3ZW9NS0xRSXVDOTB1SjJ5eElKSm1sRDFCRXJnMFY0QlBCeFByVWtuaUpReGpiY0k1cTVIMXhUOA?oc=5", "published": "2026-12-19T14:26:25+05:30"}, {"source": "NDTV Profit", "title": "Kotak Mahindra Bank Approves Fundraise Of Rs 50,000 Crore Via Debt", "link": "https://www.ndtvprofit.com/markets/kotak-mahindra-bank-approves-fundraise-of-rs-50-000-crore-via-debt-12486682#publisher=newsstand", "published": "2026-12-19T14:24:54+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: Young Renters Say 'Half My Salary Goes In Rent'. Here's What They Want From The FM", "link": "https://www.ndtvprofit.com/business/budget-2027-young-renters-say-half-my-salary-goes-in-rent-heres-what-they-want-from-the-fm-12486454#publisher=newsstand", "published": "2026-12-19T14:10:31+05:30"}, {"source": "Business Today", "title": "Strongest El Niño in 76 years could cost India ₹1.2 lakh crore: Is another food inflation shock coming?", "link": "https://www.businesstoday.in/latest/economy/story/strongest-el-nino-in-76-years-could-cost-india-rs1-2-lakh-crore-is-another-food-inflation-shock-coming-574503-2026-12-19?utm_source=rssfeed", "published": "2026-12-19T14:00:08+05:30"}, {"source": "Mint", "title": "ECB raises rates to 2.75%, signals another increase in March if inflation fears mount: What could trigger another hike?", "link": "https://www.livemint.com/economy/ecb-raises-rates-to-2-75-signals-another-increase-in-march-if-inflation-fears-mount-what-could-trigger-another-hike-11797659377943.html", "published": "2026-12-19T12:59:40+05:30"}, {"source": "ET", "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research", "link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms", "published": "2026-12-19T12:56:58+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: 15 Budget Words You'll Hear On February 1, And What They Mean For You", "link": "https://www.ndtvprofit.com/business/budget-2027-15-budget-words-youll-hear-on-february-1-and-what-they-mean-for-you-12486222#publisher=newsstand", "published": "2026-12-19T12:37:36+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: 15 Budget Words You'll Hear On February 1, And What They Mean For You", "link": "https://www.ndtvprofit.com/business/saturday-budget-2027-15-budget-words-youll-hear-on-february-1-and-what-they-mean-for-you-12486222#publisher=newsstand", "published": "2026-12-19T12:35:56+05:30"}, {"source": "ET Markets", "title": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?", "link": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms", "published": "2026-12-19T12:35:23+05:30"}, {"source": "NDTV Profit", "title": "Nike To Freeze Hiring, Cut Back On Travel In Effort To Offset Weak Sales", "link": "https://www.ndtvprofit.com/business/nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-weak-sales-12486295#publisher=newsstand", "published": "2026-12-19T12:26:22+05:30"}, {"source": "NDTV Profit", "title": "Budget 2027: What India's Content Creators Want, From Camera Depreciation To GST Clarity", "link": "https://www.ndtvprofit.com/business/budget-2027-what-indias-content-creators-want-from-camera-depreciation-to-gst-clarity-12485999#publisher=newsstand", "published": "2026-12-19T11:10:10+05:30"}, {"source": "NDTV Profit", "title": "BMC Considers Separating Water Charges From Property Tax", "link": "https://www.ndtvprofit.com/india/bmc-considers-separating-water-charges-from-property-tax-12485977#publisher=newsstand", "published": "2026-12-19T10:57:56+05:30"}, {"source": "BusinessLine", "title": "India to always retain lower US tariff than competitors; full BTA talks to resume soon", "link": "https://www.thehindubusinessline.com/economy/india-to-always-retain-lower-us-tariff-than-competitors-full-bta-talks-to-resume-soon/article71834026.ece", "published": "2026-12-19T10:18:45+05:30"}, {"source": "ET", "title": "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley", "link": "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms", "published": "2026-12-19T10:15:19+05:30"}, {"source": "ET Markets", "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms", "published": "2026-12-19T09:49:31+05:30"}, {"source": "ET Markets", "title": "European shares gain as investors digest ECB rate decision", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms", "published": "2026-12-19T09:48:43+05:30"}, {"source": "Financial Express", "title": "US to refund up to $30 billion in Trump tariffs: Who qualifies and what importers need to know", "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZHNlOEVPYng5ZDR6aGYzR2cyMzlLejBYbnA3X09OT2dySHVsV1RRckdBZDhHeVk2VDlzTVB3R3lSMEt5V1dPYnV3bzdWNjRCVGVDQmF0bnBlNUpQMWplZHo2SW81eG5sNXphSy1jMEJPcFdtVzgyMjNOdEF1MW5LbHZHNE9qd1dic3k3VWo0R1VNV29CM2tCdVc5dG1GbTNueHQ0ZU5kek9yWVVmRDJ4VzNDbno2b1ZWNldHNEdldzlOS2lQMGNSWTY2QlRsMzR0ZnpFdC1TUkFtb2dTWF8xOVJB0gHoAUFVX3lxTE8zamxXUFk5cDI2ZWpEczlPdFJaSnlGX0FsZWRCT2N0cmJEQmM2UzRCak1CTXduTlRUOXMtVzdhRlFQS1NvRFEwRGVMcHVIdEhfd1cxQlFybWVrOVhEd0dLRVVxT0NaZkpGM0hvSGM0cWhvZUFLYWZ0VDNyR2c4RS0teHRxM242SmxLNEpQRkZRX2NCdGVLOGN3TXEwYTkzbFRvbGIySkFraklzZ0pERjNiSXB3NFV1YnBnekNXTEhGbWhMb0dLVTVDOUs2RnpvM1FSSjNsNVZXNUdIT2daRVRJSnc1VXVpWDQ?oc=5", "published": "2026-12-19T09:44:20+05:30"}, {"source": "ET Markets", "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms", "published": "2026-12-19T09:43:14+05:30"}, {"source": "Moneycontrol", "title": "RC17: Mamitha Baiju to star opposite Ram Charan in Sukumar’s big-budget action entertainer?, here's...", "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPXzRXOTJTRm9KbVY3NDgzRVZKTS1heHl6TFc4SGF6NklPYjBDdnZISWZuZkF6UC1wajVFZ2NIbDFqUDB0S0tRMi1EZDhWMm1GR0JjYUtNYlg3RVU0YWJsMEFaN2F6NmZPaFA0aG4yYXVDSnpGYmpiYjdiS1dmQ2xKU2dMS3ZwZHo3OTk1TDdXUlZPMG9HTUdjd0xsZFYzOVd1UUN4Q1BRY1hqdDhpY0hGSWtwbG9jUHRHRVJSdEhIWXRfbG5ObWM3Z05nMFZGbWYwdzlFTFg5alRkZzJ0UW9qVjZ1VHFwREY0dW9JSnhscVNGSmJpOUlTa1ozQkE3aXFuX01oWNIBigJBVV95cUxQXzkzQ3BhNjA0dzJnMzJQNC1OS0c0ajhfUUwzeHh6LWR5WGZXMXYwMXFrb1hnLWRPMlQ5WjRNUjJFSFRnNEstR1hIQzdobFptQjVib0I0ekI3a3F6QTBDTWQxWElMMzZwQ3AzZ3RQY0JhQlpaM25uYjIxN1RIQmUwOVV0ek5RMnBDTVN2b19nT1cyajNqdDhkV0ZTbkRTeUs1TUN3RWx3N3l1R2prOWQ5MlAtalVOUVBScFVuZWhoSXlybC11anVTd2Y2MXFEcmNoVkNxcFNrdDh2TWFWX2lQdUtFZkprM0RqclAwM1dla3NrRXI3T0dGbXBHSzBTcXZHMjJxTkQtWWRSUQ?oc=5", "published": "2026-12-19T09:43:11+05:30"}, {"source": "ET Markets", "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms", "published": "2026-12-19T09:39:38+05:30"}, {"source": "ET Markets", "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally", "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms", "published": "2026-12-19T09:12:49+05:30"}, {"source": "Reuters", "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally", "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5", "published": "2026-12-19T07:51:46+05:30"}, {"source": "Investing.com", "title": "Canada nearing tariff reduction deal with U.S., Carney says", "link": "https://in.investing.com/news/economy-news/canada-nearing-tariff-reduction-deal-with-us-carney-says-5766063", "published": "2026-12-19T07:30:09+05:30"}, {"source": "Financial Express", "title": "Prior RBI approval must for 5%-plus stake or voting rights", "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVJEX216WnZIUzZPSjBDOVhkVlRwQUgzMkR4WTlpYnJGYzE1dmZyaFpNVmdYR0FBYmlvSHc3MFBsMHRnSmZsckV2bW5EbGNQU3hGQWxTMWJYZnd6eW9wek1YRGZoRGhMNmM3dmJBVFhoTXNZblByTTlTZEozSW1ocndSZ3lYZWQxRC04eTlYX0RqN1I0d2V4U05KbDhiOWhUWmFpYWd1bS1MdFBVejBPdHotcznSAbsBQVVfeXFMT2FTR08xeWFKZ010NGRBdWFKVWRON0U3WF9kZm5tNzNxakt6RnNMQ2RaUWs0bVNWa2tObXB5eWs5LWJxaEsybUNtSkdOQWZlOF9TQWxiaW1zeG92Z0RvdWVLUnl5M2RZLU5MNy12WTZQS2piamNhS2pLdG9FQVM2aVBxdGtSZXN4bzZheG1sRUJvaVpYck5RUGhSZG42RUVrZXVNektHRllIemM0OWttSE0xUjRQQkdadkNNOA?oc=5", "published": "2026-12-19T07:20:20+05:30"}, {"source": "NDTV Profit", "title": "Bank Holiday Today: Are Banks Open Or Closed On Saturday, December 19?", "link": "https://www.ndtvprofit.com/india/bank-holiday-today-are-banks-open-or-closed-on-saturday-december-19-12478163#publisher=newsstand", "published": "2026-12-19T06:00:01+05:30"}, {"source": "Financial Express", "title": "Beyond deposits: How RBI’s new bond framework could impact the debt markets", "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU2NaWnRJRnMxNkpCb2c4S3hCZWNFdF9MQjBlWXBUU1MtUUVRYzFXZ3pBV1BITlFhQ2xtSUgtQjhYZXMtbWdSRk1tQlBFVjhlU2NTM2p5NGtWUU1RLTNUbGo2aDhRR3dsRElURkp2ZlBtOUZLNEJ1ZXZRaTRnVWdwdVJXZS1WTU5PNnZuNGFBaWt1QndkQ0cxSVpQbUUxWGtYUktDVlMyM2k2Uk5JYlh6b2lPdFNUV19mZzRKa0JWN09lS2FrbnhZSmRlbWhKX1hWWlpaczkwdHZTd9IB4AFBVV95cUxPeUdsNGozbkdyaWE1bXh6cjFCRkN6RXh6TG5aVGk4dzVwc2ZnNHJpMzZhSGhBOE9ZTEFJN0hNNmZMRUc0eWlRcnRtRERiOGxBVEI2Z0hmZlBRbHdRcWpMNVZjUTRxU1BZTTZFSnZVdG5NUVJhRHdIYmpBWkQ2dGRoYTd3aGRoX2pxejZqSlBsa0NKbXVodERuTjB1LUVPZk1VeUR5OXlEaXh1Z1pMSmpvSXBwNkJZYXRjSDVYTkUweGxBbGNHZjd5RUxWbk5WeTVSWkcyUWIxa0hCVWJrMGlKQQ?oc=5", "published": "2026-12-19T05:30:00+05:30"}, {"source": "Reuters", "title": "US agrees to extend Trump tariff refunds for smaller importers", "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5", "published": "2026-12-19T04:45:03+05:30"}, {"source": "Reuters", "title": "Trump says he wants Fed's Cook out, as Hassett prepares report", "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5", "published": "2026-12-19T04:24:46+05:30"}, {"source": "Reuters", "title": "France passes 2027 budget, Macron's last, ahead of presidential vote", "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5", "published": "2026-12-19T02:48:18+05:30"}, {"source": "Moneycontrol", "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99% stake in IndusInd Bank", "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1g5Yy1Jc05Vak8yV21GVWxvVW0ySDYwaGpRLTJnaUU5eE8wVXBUZEJtSWJpWDNaNzZ2MDdxamZQQm5oWGtCLTZ3M19yTGdzc29GbkN4N0NRLWFRMnBkUENzVzA3c3VGWjByRFlWSzVQUHIyWmtBcWFVZkZibEhBQnJfYlczTFJ5SEtnZHJZN1NNT3BXN0tJSVVrSG5PbDJleXh6M2U3b2pRTlZVc1d5cWRiLTBWUEFUTDdxSUhlR18zSGNTeF9uemk5WHU3UXcyQ29BQ3BCajNSeDZ0d0HSAeMBQVVfeXFMTmNKaFNMZWJta1dFalpzZ0FEM3I5OURaS0tibHU0VWdrVkIyYk5ZZU1LNW9wTDcxV3UzVG1pU0NjQnRjaFI1RlJfdnNiblc3N2ZoU2E4MDBLRk5yM3BIMW5fd25iVFA1MVJDQmtGNjk1b2txNkxhUVEwQ3RBaUtMSEFCd2RvdHl0TmR6UFRDYkU3THhjNUY2ZjFCSjFMc1MzREQxa2ZYdGsyRl82T0tzdEpHYmEzc3E5REgzQk5FeWlJRGt3ODNCSWhTdUhuNVJhNVNjWXZFVlAzOGUzd3E5VVNNTjQ?oc=5", "published": "2026-12-19T00:55:12+05:30"}, {"source": "Mint", "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary", "link": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html", "published": "2026-12-19T00:52:26+05:30"}, {"source": "Mint", "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%", "link": "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html", "published": "2026-12-19T00:43:09+05:30"}, {"source": "Financial Express", "title": "India’s US tariff advantage to remain intact: Piyush Goyal", "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTlRad0hMTlhzU2NOVUh2WXdtNFhvODlZOUpaeV83NTA0TWw3NHpaczFNM3A5MlZsVWZaUUhFRlUxWF9sNXNkZjlUcEtSNGFZN1RfVXhVSjIwTjF0VDduekN6M0JNZkdqUUhDcU9fTDYyY21hY2phUDBjQkdWWURMcWNVOW9ESVAxeTliZ3dyTXlZWVJ3OG9oNFR4NWlSZmo3ZUdaYjBad21RMzAxOW8tN1FnMNIBugFBVV95cUxNWndYQnhNRU5ZSXRWSTJEVnJqcnUwQUNBY3BTY19Cd0RNZkdVUzBkNHpKbzNzT3dNckRXT0hzdHJQYXBlS25McUdJYnozYkI4VU9uMGdQSTlGRFVYN2x5dlNIVTBhU2ZId3RsY0pYc3dOYy1Vdk00WnJla2QzN3VCbUZETVYyYWhVczkzYmlEallNV19IMEQwQVd4X2VoSXRGOE93NXk1TS1EREp1NFE4NnRBcnZaajlBVWc?oc=5", "published": "2026-12-19T00:41:33+05:30"}, {"source": "Financial Express", "title": "India, UK consider corrigendum to fix Scotch tariff row", "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2NfbWtIRXVkTEw1cklyUnhmQVI1MGhVOVJVdDVDVFBTNG5OY1oxbUlWb3FONHMyMWlDSTl4c0dFRl9nVElIZGY0YlRlWE9kYkc1N056R2c4ZEpmbVdZVk55aGNlVG5KMEFBZDZuRU5TMWVQMmt6czJLRWVpWnNlbF9nclBwbmtwbnR2WmJvSHNaeWlqZ005MFJLeDZ6eWl1VUpxU04zYklUUzduNWpwY9IBtwFBVV95cUxQekwyZ2k4anRsbGlIbVJGdmctM3drY1E4dVZNTl9tcWRsd3lERVFoZFItdkF3clZpNGI5RzI3U3k2aTcxWkdRWmt0UlRFeW5tTVFXRnI2WTdjRGl1a3lfVTBDTndFSHQ1UWFQeDVEanVCUk41YkVZY1VPMURoT0V5MHhiOHZtbUhIeHlndkstOHBwTktDMGlPdFlna2NxdTc0OUIzMjV4NjhfYXlva2tWcHpaUzdtMlk?oc=5", "published": "2026-12-19T00:36:50+05:30"}, {"source": "Moneycontrol", "title": "US Core PCE, Fed hike debate and AI sentiment set to decide whether the metals rout extends", "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcEhZcmlBR1A2ZWtBTnItaGQzMDRuM29XbUYzVThYQ3BVZGs1bDJQcVBFYWZqaVBUd1ZYaDFLRUhvbjktU1hEdkpPQnNITl9Db1pmMll1YXY3UVlialhRZ0xNTnRzMUJFTENQLW41TkthYkUwVTNUa1pnQTh2ZEZzR3RRNWhiTVY2Rlk1MlVVSW9VMEJPczV3OEItdVRIWWZFLTE4SHhCN1F3eDZvdkV6VXBVTDhXMEhzekhIbS1pWldvSl9KX3FUbkIxRzlXdV8yY2o1bC0xT0Z4Q0hmRGVkNWlWN2VHOEVlUFE?oc=5", "published": "2026-12-19T00:30:52+05:30"}, {"source": "Reuters", "title": "Canada slaps tariff on some imports containing Russian steel, aluminum", "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5", "published": "2026-12-19T00:07:16+05:30"}, {"source": "Moneycontrol", "title": "Trade deals with US, EU and Canada to give Indian exporters tariff edge over China: Piyush Goyal", "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORTMySHg3UWZ0c011QnZScmYzdUFIOVFhNGZVLUx4X2VGWk53dDFNTDQ2Sm9oVGxXVGxmMzNQRVpjQ2NPaVRYbGpRMF84R1hZV1dEcS1UU1ZnUVg3SG9xVHNoM0xuSENBYVlleU5NZUViX1VjR1RpTTB1aGxsTm1uUUhybHVpOWVZZGxYV3l0b08yMTVZOUNUVlNBc044M1loVHFYNjRSWFplMHhGLXhRNHlnRmNocVd3TjRLQkJweTgyN3E5MGhjNnViUGZTZG1lbU4zZGl0VGVnTVFYRUNhcHN4RTU0QdIB6wFBVV95cUxONkFXVXR0UnZqSl9rS19Jc2lxNVpiaTZKWHpzSjVmNzc5bHE3a2ZkYUV1ZEhQSy1mWEJESEdvd0dHeU9xekxjaFZueXRyUHU5Zk5VN1M0T0xFWUl0OVBSb2VQNDlId2JSTTNSbVhlUUx4UmlWTTNWeWlHVHRVWTQ2V0JhSzVUUGdXamlndWNSTDkyNTBmaG5yZWNqeElnd1VHSXBoNUVERHJabEVJd254U2QxQlNPa0FMTFVQdmwwRWlLeVpBY29KVXlyN2F5ZmNJRnN3eWwxd2RuNUM5djI5QUZzUnVqZHBJbEVv?oc=5", "published": "2026-12-19T00:05:40+05:30"}, {"source": "NDTV Profit", "title": "Gold Loses Shine As Hawkish Fed Bets Spark Second Weekly Drop: Should Buyers Step Back?", "link": "https://www.ndtvprofit.com/markets/gold-loses-shine-on-profit-booking-as-hawkish-fed-bets-spark-second-weekly-drop-should-buyers-step-back-12485001#publisher=newsstand", "published": "2026-12-18T23:52:07+05:30"}, {"source": "Business Standard", "title": "RBI board approves KYC, AML and customer service norms for external review", "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2hqTVM3MElYSlFsRHIxSjBVMUxpSnNxLVN2ZWJTYW1PdmNIR1RnNkNiMlJxeEJZYXlpekMwSU1JOXJtRWRQOC1GMzVoZ2Z2U0tMdHZBZ01wRFRldVRISkFMeWpTSG9LQk9yX3piaVlXZ1BodjJ5QThkMXhCRk4xWjFTbHoxNDUyaE5SZmp1Xzl4cUZ2LUFLUHFybDFzcXI3ZGQwdmkzWHdEYVQzcW1NemxrRHptODBFQmpFSmI4ZHZJWUlMSG9Sc0lrV0pMZU1lT2x1Z1dOZ9IB3AFBVV95cUxQNFpKaUkzUjFtczNLU2ctNUFJMWV2QkttT2lXaERJU0hkZm42RDdfV2M5ZzNKNTFBQ0dWYnd6a3RseDZxSWdtd1ZuZ3RtQXF1UlFUQ01OWG9lWjJxOWVXLWZEbktUUERhQWgzMHZmR2pPRkxBV1F0anQ5blNIOGd0UE1GZ3ZLWVYxMkZ3cURIRVZCeWlvWURjTUQtTGN2SEVmTmtpUFdSb3JNWWJFaFR2VURRNDVHNEpxVGhrTUhhdF9rWTR4YVJlZjM2YWZIVFExZ25vZDB4bDZyZUlf?oc=5", "published": "2026-12-18T23:40:52+05:30"}, {"source": "Reuters", "title": "European shares gain as investors digest ECB rate decision", "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5", "published": "2026-12-18T23:20:42+05:30"}, {"source": "Business Standard", "title": "Public sector banks may see FPI boost, but voting right cap to stay", "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS3N3ajcxSmh1QVU0U0Z4SG5LcnkyTjNUR0p5WDkweEsxRnotRk15b0gyakdaYk9wZjQyNnZnNXlwQ1h1Rzh3dWlOb1BwR3RZVk5jcFR1THprVjBOSkhocC03MXlPdFN4UmYxbGJ0OUszQmo5eVNsY0tteXdaRmFpZWk2endFN0pjejhVQm1pUkZQM3gxbHdwRWdnY1VhNEJsNldrdkNiTVF0T05RTmRuUjYtZ29KUzBTNXNqYlMyT1lUZFpHTVFEVlJBTlJwUdIB0wFBVV95cUxNV25Pc25jZ00wR0d5d3d5ZjFTWTM0UV9RUV9LUmRkSEZZRTQwQlV1RFNyVU5MOXZEUElzM1VYNUU3VkQ1WXlaTWxQODRDZW9PT0NTT2dhR2ZuTmZwRExmRXdOa2NOSjlrM0dlSXR3MTluUG5kaEFmTGxVbk5JRl9fVEMwN3B0R0JFdjdKeERPcHlmZDhiSnRheFY2SUZCUDJ2TFlFanFVNmg3MWpaU2VJUVNobHFyaXh3Ul9kT29GUlotTkphWGpxUWxfZWlheWxINlFJ?oc=5", "published": "2026-12-18T23:17:50+05:30"}, {"source": "Mint", "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank", "link": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html", "published": "2026-12-18T23:17:33+05:30"}, {"source": "NDTV Profit", "title": "RBI Approves Kotak Mahindra Proposal To Acquire 9.99% Stake In IndusInd Bank", "link": "https://www.ndtvprofit.com/business/rbi-approves-kotak-mahindra-proposal-to-acquire-9-99-stake-in-indusind-bank-12484870#publisher=newsstand", "published": "2026-12-18T23:04:31+05:30"}], "top": [{"title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99% stake in IndusInd Bank", "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb1g5Yy1Jc05Vak8yV21GVWxvVW0ySDYwaGpRLTJnaUU5eE8wVXBUZEJtSWJpWDNaNzZ2MDdxamZQQm5oWGtCLTZ3M19yTGdzc29GbkN4N0NRLWFRMnBkUENzVzA3c3VGWjByRFlWSzVQUHIyWmtBcWFVZkZibEhBQnJfYlczTFJ5SEtnZHJZN1NNT3BXN0tJSVVrSG5PbDJleXh6M2U3b2pRTlZVc1d5cWRiLTBWUEFUTDdxSUhlR18zSGNTeF9uemk5WHU3UXcyQ29BQ3BCajNSeDZ0d0HSAeMBQVVfeXFMTmNKaFNMZWJta1dFalpzZ0FEM3I5OURaS0tibHU0VWdrVkIyYk5ZZU1LNW9wTDcxV3UzVG1pU0NjQnRjaFI1RlJfdnNiblc3N2ZoU2E4MDBLRk5yM3BIMW5fd25iVFA1MVJDQmtGNjk1b2txNkxhUVEwQ3RBaUtMSEFCd2RvdHl0TmR6UFRDYkU3THhjNUY2ZjFCSjFMc1MzREQxa2ZYdGsyRl82T0tzdEpHYmEzc3E5REgzQk5FeWlJRGt3ODNCSWhTdUhuNVJhNVNjWXZFVlAzOGUzd3E5VVNNTjQ?oc=5", "published": "2026-12-19T00:55:12+05:30", "source": "Moneycontrol", "sources": ["Business Standard", "Business Today", "Financial Express", "Mint", "Moneycontrol", "NDTV Profit"], "score": 17.47, "count": 6, "india": true}, {"title": "Bank of Japan raises interest rates to 31-year high, signals more hikes", "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSjRxUEJtLUlXbENXcTllc1lhMjV2UXBxaHJ4X0I1NGdqcVo5WWhHblB2dXVNbDlXcEgwS05tTEVyalRyYi1xTk01dmZRTjJ3WGt3U1lneUVTSW5YMTRJaFEzeEJVOFQzZENib1VRUm9HOEx3WGM2UUZiMk8taW5VbUUxcXQxZGpVejcwZDRJZDAtTGJHVmhCQUpCOExTaHk4M3B3aklNNnRlNmNCUEpBdDBiY0dpWUd3YU1PVlJEYXpMN0FCZWhvLUwtaHBZbllN0gHWAUFVX3lxTE1EWmFzVVhNbU9BWlg3bVZ2RHRmcWwzM2VUU0NMT3ZnZXY1VHRaZFlkSXB3ejR6TkFQZDUxd29BdmZvVDNpR09HQjRENE1ZejU3X0VSSFdweG13by1OWlhieEdPZWptai1zb1ZPQW05dFM0NktlbEl1NWdlbU95dnVVR25fdi1NWUJLR2I5NVZiWjZjUEpfc081RnNFVEFKTWlMRzhDampYWlFiWkU1WVQwWm5oSndKSkpQUERobkpETzZpaS1KamRBUzI3SU0xaHJCY2RSTUE?oc=5", "published": "2026-12-18T22:16:35+05:30", "source": "Business Standard", "sources": ["Business Standard", "CNBC-TV18", "Mint", "Reuters"], "score": 12.75, "count": 6, "india": false}, {"title": "Rate cuts off the table for now, no preset path for monetary policy: RBI Governor Sanjay Malhotra", "link": "https://www.businesstoday.in/latest/economy/story/rate-cuts-off-the-table-for-now-no-preset-path-for-monetary-policy-rbi-governor-sanjay-malhotra-574459-2026-12-18?utm_source=rssfeed", "published": "2026-12-18T20:45:07+05:30", "source": "Business Today", "sources": ["Business Standard", "Business Today", "Moneycontrol"], "score": 11.12, "count": 3, "india": true}, {"title": "Gold set for second weekly fall as hawkish Fed keeps investors wary", "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms", "published": "2026-12-19T09:39:38+05:30", "source": "ET Markets", "sources": ["ET Markets", "Mint", "NDTV Profit", "Reuters"], "score": 9.2, "count": 5, "india": false}, {"title": "Rupee slips to one-week low on dollar rally, debt outflows", "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN3JsLWxXcEY3dTRwVm9id0sxaGtaamFHVjR5MGdtbXNUQ0ZpeFFKR1d5SWFBU2pPZk1VeU15RmtnNTlqNVJZZnNhdkVpbm9QSjJOckdVbFVMS184UTA0V1otdWc4bWlnYlVoc3NMMzJGQUFOaE9WTEl6YXJGOUViVjFJMVdWUGNxZ3EwaE5YOWR6LVU1ckpGdmJyMTFLekdqWVdRYmxoSmlaN212bGYwV1ZtaEdNRWh3amFSYm9oc2E5dFk00gHKAUFVX3lxTFBXc1NacHZXQVN4Mzg0T0xJNjVBSzFLRVM2RFBMd3FLY2ZMR183aUV0blBBZXhxazVhODlOc0RZbTVRVllTd1VVdURGUlNtS1FnUXIyNGlRZ1I0eDdMSEszckVSN1ZuaDh3dGNNaVJ6X0thcUwyeFlvRDRRaXlJOG9sZmxDUk1qa1Y4QVphTENSV1JrODQ5b3hIRTV3NGN1S25kZWZBVlRtaERMeGRtUlVaNGJKdUxGUV9TYXItOUJEaHlXTDNucTNPUUE?oc=5", "published": "2026-12-18T16:46:34+05:30", "source": "Moneycontrol", "sources": ["ET Markets", "Moneycontrol", "Reuters"], "score": 7.79, "count": 3, "india": true}, {"title": "Rupee rises 12 paise to 92.15 against US dollar in early trade", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms", "published": "2026-12-18T10:01:46+05:30", "source": "ET Markets", "sources": ["Business Standard", "ET Markets", "Moneycontrol"], "score": 7.23, "count": 3, "india": true}, {"title": "RBI to conduct ₹1 trillion 28-day VRR auction on Monday amid liquidity gap", "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRmMzb2ljdlpPd1ZUenF6NFZZbWUzdUNjRld6S0VMNGdSNTdWME5fVjRXcmZuaHM0UkdzSFF3SkNaZUR4bmh0NHdpTWUxcUhjaDFlcXNXUzRYeTMyM1RlQ0g4dkhKdFZxLVFFNjVPZzlJeklTaXhmTnJsMERwd1RSdkNWNWIyQmRrNlV6NGRvcklad1R5a0dpc1ZpTmtGRjR2MmU0TUNvQ1plQXhZRVF6Q0ZoNzdZMDZrd1RzaFZCU2NRRTA5ZkxWVXltYUxBb1NoN0UyNVcwMNIB3AFBVV95cUxNNVhDNjdxMm1uQzZsQXlENkZXU0wzN2hQcnY2cDBpRlZJZE83Ni0xN3ByZ1JxYUtmSGo4SW12c2VTRWhjVU5KUWsxMnd1V2xRVUgyWExVWE1DV19RN0xFSDZYMzRZZWxfSWp3WUpINVJ4dzRvazJLWEtFNFB5cHZnTllZNVloUVZPV2tqOEhIbUNZTnljY2RwZ1BFajMzYllzRlRWQWN2UV9jcFNzTC0xa0t5LS1hZHZYaTl5TkZqQnZsWTlCOVprWnotZDYzRkN6TVdzVGxic0N2aEJK?oc=5", "published": "2026-12-18T20:23:42+05:30", "source": "Business Standard", "sources": ["Business Standard", "Moneycontrol"], "score": 6.59, "count": 2, "india": true}, {"title": "India's forex reserves rise $3.45 billion to $702 billion, snap four-week declining streak", "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMlZwQmhIaXlOS3Zoem5XakNmdjhKU1N0QTZEN0hPalRqdGUxNGF6bnN1b1dIdXVoYUk4dm56dzk0MFhuVkdzVDFlOUJJNEZXZXhjUFpqa2d4bDJ4cGQtN0tLbnRMSkUwaU9VZEItR0dTY1pZT3hsZFBnM202djFSekJ3WTNzbHNPZzZLY2lLUDROdXg2Uk42TXZ4MzRzbnpTN0pVUnFjRGM2SGJlZTJ6Z0t6UjR0YVRpUHNTM3I4ZUF2dVJwWURQQXNXTVVWY1pZVUN5d0EwS1Rudm5ydkRFd0RRUXfSAeoBQVVfeXFMTklNN2ZIei1lcDZGampoWXNweTMwcDdnZ3hGX3BZWVVuVEpTc0RIc2hqQjluS0JzNXBxU3lvZU9QZk5leGY0OEp0NXE4TFVBdV9TQjU5Z2lmUldPUWxIQVV1bGF1ZGhCZVQtcUsxVUQtblRGWVh6eGZFM1hoa0NYcmQxMDZTMzVfY0ROOHAxbE8tMHE2WUNGVmsyb252WDN2Y1ItOGdreklhT1Z0UkJldFR0dFU4MjRCNEhFOEtrem1Cd091VGFWQmxDX2lBSTdlY1FMRDFEWldzSVZpc3dOZzlVY2dlSlBGODd3?oc=5", "published": "2026-12-18T19:41:08+05:30", "source": "Moneycontrol", "sources": ["Business Standard", "CNBC-TV18", "Moneycontrol"], "score": 6.54, "count": 3, "india": true}, {"title": "RBI MPC minutes: Members flag broadening inflation risks, El Niño threat; differ on pace of rate hikes", "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGV5WFI0N3oxUE93bV9DVVVFWkhMLXd4SFNNMllJUnd6cUhFc01SNEs0ZGlWRFloeHFIZEtyNzNSTzlna1lZM3VfOHhvWURLY1lvNk9jandtQTFxS1JlTlFWUkJCQXZ3Y1djanRFYnBCSmw5RWRyT0FsS2VPWTJRNDBUc3RoT29zTzRWcVZEb1kwcmdNclU0UG8tY1ZROWZSYzFiQ21iM2RtMS1udUptXzBBYzk1WVYwZmxVZjB3cmNFZlEtbkw4Y1hIRjB4NGlDZFJnTEZuTzlIY3Rfd3VZMVhqVFEzZVRQNkxRb0pScWpZeF9w0gH6AUFVX3lxTE5fbloySUhKTjZHTTB0Ymc4dEJ2enJLNHNGdV93SkpJWmwxa3BiOTNEMWlqTm85UWNzaWpzSjUwWm92WWU2aGlQX0Rxbl9UTlZ4OHFMRllUVHE1TmJrNmhXOWVoajF3c3VXSmdTVzFrQ3VVS2dyeEVZc0JtTzhvelZzWEY5bUFxZExNTHJ1ZV9pME5ubkh4bS1acE8xSzJNdl9EQnRnTUh4NDRNV2piZVVoNERldS1aUnYzbUE1azVrRmpNWl9xckdVeWpjdzloLUI1SVdDTUJtSDBXSklKN2lfS1AwVlVsdGMxdGpVbTAwaTlHb2lkUmVjZ0E?oc=5", "published": "2026-12-18T18:01:13+05:30", "source": "Moneycontrol", "sources": ["Moneycontrol"], "score": 6.4, "count": 1, "india": true}, {"title": "India to always retain lower US tariff than competitors; full BTA talks to resume soon", "link": "https://www.thehindubusinessline.com/economy/india-to-always-retain-lower-us-tariff-than-competitors-full-bta-talks-to-resume-soon/article71834026.ece", "published": "2026-12-19T10:18:45+05:30", "source": "BusinessLine", "sources": ["BusinessLine", "CNBC-TV18"], "score": 6.25, "count": 2, "india": true}, {"title": "Investors react to BOJ's decision to raise rates", "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak5ubGEyMlZsTnJnN3NxMlh2ZmNhM0tOemlTM21DSWRhRnBQOTRqLTl4cU1YcGk5aFZuV2R1YW85a0lyS2ItZ1hFaF9vdXNabFBIRDZzSzNDZWEyRTMzMWZ6REljSHY2dUF3ZnFUdUx6dWJuRHFHMlc2bFlzcDlVLVNCenFFclMzbWxKNlp3YUpTMm5laHc?oc=5", "published": "2026-12-18T12:43:53+05:30", "source": "Reuters", "sources": ["Investing.com", "NDTV Profit", "Reuters"], "score": 5.96, "count": 3, "india": false}, {"title": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean?", "link": "https://www.livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html", "published": "2026-12-19T23:05:06+05:30", "source": "Mint", "sources": ["Mint"], "score": 5.82, "count": 1, "india": true}, {"title": "India’s US tariff advantage to remain intact: Piyush Goyal", "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTlRad0hMTlhzU2NOVUh2WXdtNFhvODlZOUpaeV83NTA0TWw3NHpaczFNM3A5MlZsVWZaUUhFRlUxWF9sNXNkZjlUcEtSNGFZN1RfVXhVSjIwTjF0VDduekN6M0JNZkdqUUhDcU9fTDYyY21hY2phUDBjQkdWWURMcWNVOW9ESVAxeTliZ3dyTXlZWVJ3OG9oNFR4NWlSZmo3ZUdaYjBad21RMzAxOW8tN1FnMNIBugFBVV95cUxNWndYQnhNRU5ZSXRWSTJEVnJqcnUwQUNBY3BTY19Cd0RNZkdVUzBkNHpKbzNzT3dNckRXT0hzdHJQYXBlS25McUdJYnozYkI4VU9uMGdQSTlGRFVYN2x5dlNIVTBhU2ZId3RsY0pYc3dOYy1Vdk00WnJla2QzN3VCbUZETVYyYWhVczkzYmlEallNV19IMEQwQVd4X2VoSXRGOE93NXk1TS1EREp1NFE4NnRBcnZaajlBVWc?oc=5", "published": "2026-12-19T00:41:33+05:30", "source": "Financial Express", "sources": ["Financial Express", "Moneycontrol"], "score": 5.45, "count": 3, "india": true}, {"title": "Budget 2027: Prepay Your Home Loan Or Invest? The Maths After The Rate Hike", "link": "https://www.ndtvprofit.com/business/budget-2027-prepay-your-home-loan-or-invest-the-maths-after-the-rate-hike-12487112#publisher=newsstand", "published": "2026-12-19T17:04:48+05:30", "source": "NDTV Profit", "sources": ["NDTV Profit"], "score": 5.32, "count": 1, "india": true}, {"title": "Falling energy prices could limit RBI rate hikes, ICICI Bank report says", "link": "https://www.thehindubusinessline.com/economy/falling-energy-prices-could-limit-rbi-rate-hikes-icici-bank-report-says/article71834769.ece", "published": "2026-12-19T16:03:59+05:30", "source": "BusinessLine", "sources": ["BusinessLine"], "score": 5.23, "count": 1, "india": true}, {"title": "RBI says no ₹10 plastic notes have not been issued; debunks social media video", "link": "https://www.cnbctv18.com/economy/rbi-says-no-rs-10-plastic-notes-have-not-been-issued-debunks-social-media-video-20057321.htm", "published": "2026-12-18T21:39:33+05:30", "source": "CNBC-TV18", "sources": ["CNBC-TV18", "NDTV Profit"], "score": 5.2, "count": 2, "india": true}, {"title": "RBI MPC minutes: Inflation yet to peak, may moderate only from January-February 2027, says Poonam Gupta", "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOelFTcV84T0F5elFSYnBRckNGbXk2SUx0WlpuTU5OM3NQRnE3U3pOSDR5WXZjR2lSQUtrWnpvbi1PZUIwTDFXTF9jT1lobnlOT3E0UjlaODBCUWpISWloWkRBdE5EVUhodFBpRGVsYWRGMF9YVnY5NGdPcG9scEFLT2RlSWFJZ1dSVTlFUkpDZi1pdzNUVEttd2gtZjZfRTNocU03cUxKZHd0WlZvYi1VSXdWSFNJdWhTZXBtbzJJUnVYU204bjZUakZIRnZKdWpiQmdMcmdMc243MXdtV2t0NkpCdnh3QXA0U1pJYmhaZjl2Y3NsdlHSAfsBQVVfeXFMT0NZaDk0TUdicERCcllvMEM3QndUcU1PZ1dSd0VmamhmaFo2eDJEZVBNM25SUVJJSjQ5b2QxbHJoZFZPclNpdXpUUGR6eFhHYkQwWHlrQ2ZWQk81ZW1JUEZrSXlSR1o0QWxyRVd0V2FFTUpCUlZqdU5pSl9KNGtDQmQyTGpmdV9VajRZR3pNZHJWMWpLTkVXV3AtS2Z0OWdlQWN5UF90VU5aR1JXcTVfRExQd3pyaVdxUy15cS02c05jTHZYRVRHWXY4SGVWOEhiUXA5NWpCaEMzaW9tWHozQk1uak9kOWtNZi0ydUhCSWpNTUQxem5vZ2xuNFk?oc=5", "published": "2026-12-18T19:33:19+05:30", "source": "Moneycontrol", "sources": ["Moneycontrol"], "score": 5.02, "count": 1, "india": true}, {"title": "RBI MPC minutes: Ram Singh warns hawkish guidance risks over-tightening as 75-bp hike takes 2-3 quarters...", "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNR1Z1R1YyWHNMaGRSQzJuN1lUOWE2OFBHZUs1MkFZd0dZRkFVeDV6alpFNGdiSFBBbUQwbVlsRDRxNDBiSmN1UExndENKMXk3UjJRRy1ScGZRMDJ1VHRQX2hkMlI2NWZqZDBBamxrOUxiSnprdzJUU2RkTWV1ckoxODc3dGY5TjFRN0lXUFpva21xTG9xVzZsbk4zOFBxNjV1YXc3SklaSWl6RDlKZk9IdGQ0NUQyclBWb05idXdPLVZaR3NwMjRwTGFEX2VyeWlLN3N1SFVvYnhJTWxsbGZueWZEa0lNdUc5SlhyWm00cmN5RFJ4Z0toZDVqWWNDVVhjTzNOaER6NGRtQdIBjwJBVV95cUxPQ3Vnc3MxOWRXTE0yb29xaW9IcHJoWmpReTBnREtKYXQwc2tqajUwRFJ5WHBqazAwSjljN2hyNHotQlVtcHp0cWVRQndDVWd0a05ldEtDQjlnY1daRHlyTHctSjVGVVhZSVZOZWh4dkhubWQtRUtPaEU2Z1hnUkp5SXRsVlVnQVRQVVNoMTJRNmtlalhHc09HRV9KTzlFYTRXcmhOQUdsMWtuTEVZYUljMzdHTnZVM3U5eUYwU1Nwekh6ZGhfd2o2a2s5OVZheHlMbXQyaFRpSFhScHFWMnhkUXgteDRieWRRNFV4a0czYWtUd0NGNXI2a21zM3ZUMkdWVDBFZWI2Wkd0c2RPN1BF?oc=5", "published": "2026-12-18T19:30:48+05:30", "source": "Moneycontrol", "sources": ["Moneycontrol"], "score": 5.02, "count": 1, "india": true}, {"title": "RBI Conducting Due Diligence On IDBI Bank's Potential Buyer Fairfax", "link": "https://www.ndtvprofit.com/business/rbi-conducting-due-diligence-on-idbi-banks-potential-buyer-fairfax-12483732#publisher=newsstand", "published": "2026-12-18T19:11:10+05:30", "source": "NDTV Profit", "sources": ["Business Standard", "NDTV Profit"], "score": 4.99, "count": 3, "india": true}, {"title": "RBI MPC minutes: Strong monetary, credit growth alters growth-inflation balance, warrants attention,...", "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWEZHWWRCOFNrUngyVzJOUXQzbVhBbF8wM3dVa1hmT3NJU3cyVE5NRUJraGwtcXBaSXZSV0d3by02OGhQUDRSLS1tZndlNFhSQkkybXdpMTZ4bDZESTJ2SDBQdGdjajd4b1RVVl9rUzFoVjQ1RWRWLWxWTDk4S0Fqb0xORnhMbjVJOEJGZnVwOTBXNW82UFJEV2hpVEdnLWVFTkM5ekNWbVFwbnh2WnA2UjNEY3J4dXZZcllPdDdnNFpUU2tNUWFqOU9hZVllb1JFVVQ4M3U5Xzk4cWxTWFZ1Zldhai1PclRIRkNfOTJIbkkwb2tvVWhsaVdqS3RvSjlDOUQyYWhVLUFaVENjTy14SkowVjlrUdIBmwJBVV95cUxPM0hmRDZpR1FJSTkzenF2VFFLUW01VDdyVEhYaXJranhnUTFsa0hpakxGV2dsYUVLN2pVM2R5WGN2VS1LZWZvaThMdkZOLWRJemhRWDRMNWtwRmRyOFloSmY2cVB6WG80cG5KSjV4LUFFbzZxUUtKSEVQM3l1M3ZpbVV3VXZJMy1JTWd2c01EeGE5SC1mOWpuUVItQXZBTmVFWG1tcUJRakdoQmxQcU5HYnNzMzFJLUZfN19BQ2xaSlVMVElRY3B4MTFpbXFhem5nbDRFVnZuWGQtcjgtMGYxZVdSNkdXRkZqSjBFRGVNOEJCbDFtMmZhOEUxT2EwSU9RX05Ib3RtcUd5QkE0Ri1reVptTE1qRHB3cEx3?oc=5", "published": "2026-12-18T19:09:46+05:30", "source": "Moneycontrol", "sources": ["Moneycontrol"], "score": 4.99, "count": 1, "india": true}, {"title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research", "link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms", "published": "2026-12-19T12:56:58+05:30", "source": "ET", "sources": ["ET"], "score": 4.97, "count": 1, "india": true}, {"title": "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike", "link": "https://www.ndtvprofit.com/economy/inflation-at-6-1-wasnt-the-only-worry-rbi-minutes-flag-a-deeper-problem-after-75-bps-rate-hike-12483550#publisher=newsstand", "published": "2026-12-18T18:36:07+05:30", "source": "NDTV Profit", "sources": ["NDTV Profit"], "score": 4.95, "count": 1, "india": true}, {"title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023", "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms", "published": "2026-12-19T09:49:31+05:30", "source": "ET Markets", "sources": ["ET Markets", "Reuters"], "score": 4.71, "count": 3, "india": false}, {"title": "GST-led consumption boom fading? Higher EMIs, sticky inflation could test India's demand recovery in 2027", "link": "https://www.businesstoday.in/latest/economy/story/gst-led-consumption-boom-fading-higher-emis-sticky-inflation-could-test-indias-demand-recovery-in-2027-574542-2026-12-19?utm_source=rssfeed", "published": "2026-12-19T22:15:08+05:30", "source": "Business Today", "sources": ["Business Today"], "score": 4.25, "count": 1, "india": true}, {"title": "Indian shares open muted as elevated crude prices to weigh", "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5", "published": "2026-12-18T09:46:18+05:30", "source": "Reuters", "sources": ["Mint", "Reuters"], "score": 4.21, "count": 2, "india": true}], "digest": null, "rbi": {"policy": {"repo": 6.0, "sdf": 5.75, "msf": 6.25, "bank_rate": 6.25, "reverse_repo": 3.35, "crr": 3.0, "slr": 18.0}, "gsec": [{"name": "6.20% GS 2029", "year": 2029, "yield": 6.8542}, {"name": "6.53% GS 2031", "year": 2031, "yield": 7.0919}, {"name": "6.94% GS 2036", "year": 2036, "yield": 7.2358}, {"name": "7.06% GS 2041", "year": 2041, "yield": 7.3983}, {"name": "7.63% GS 2056", "year": 2056, "yield": 7.6485}], "tbill": [{"days": 91, "yield": 6.1342}, {"days": 182, "yield": 6.64}, {"days": 364, "yield": 6.73}], "call": [4.8, 6.3], "fx": {"USD": 92.3659, "GBP": 118.3457, "EUR": 99.2022}, "gsec_asof": "2026-12-17", "fx_asof": "2026-12-18", "call_asof": "2026-12-17", "at": "2026-12-20T00:45+05:30"}, "repo_history": [{"date": "2026-12-04", "repo": 6.0, "chg_bp": 50}], "mpc": [{"start": "2026-04-06", "end": "2026-04-08"}, {"start": "2026-06-03", "end": "2026-06-05"}, {"start": "2026-08-03", "end": "2026-08-05"}, {"start": "2026-10-05", "end": "2026-10-07"}, {"start": "2026-12-02", "end": "2026-12-04"}, {"start": "2027-02-03", "end": "2027-02-05"}], "mpc_last": {"date": "2026-12-04", "actual": "repo 6.00% (+50 bp)"}, "status": {"RBI speeches": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "RBI releases": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "PIB releases": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "Fed speeches": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "Fed releases": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "ECB releases": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "ET": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "ET Markets": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Mint": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Mint markets": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "CNBC-TV18": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "NDTV Profit": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Business Today": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "BusinessLine": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Investing.com": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Moneycontrol (via Google News)": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Business Standard (via Google News)": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Financial Express (via Google News)": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Reuters (via Google News)": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "News"}, "Federal Reserve FOMC calendar": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Calendars"}, "ForexFactory global calendar": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "cached \u003c 1h", "group": "Calendars"}, "Yahoo Finance (markets)": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Markets & flows"}, "NSDL FPI daily": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Markets & flows"}, "RBI current rates & yields": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Official"}, "GitHub Pages publish": {"ok": true, "at": "2026-12-20T01:00+05:30", "last_ok": "2026-12-20T01:00+05:30", "note": "", "group": "Publishing"}, "NSE / BSE FII-DII": {"ok": true, "at": "2026-12-20T00:45+05:30", "last_ok": "2026-12-20T00:45+05:30", "note": "", "group": "Markets & flows"}, "NSE FII futures & options": {"ok": true, "at": "2026-12-20T01:15+05:30", "last_ok": "2026-12-20T01:15+05:30", "note": "", "group": "Markets & flows"}}}</script>
+<script>
+(() => {
+const D = JSON.parse(document.getElementById('payload').textContent);
+const $ = q => document.querySelector(q);
+const NS = 'http://www.w3.org/2000/svg';
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === 'class') el.className = v;
+    else if (k === 'href') { if (/^https?:\/\//i.test(v)) { el.href = v; el.target = '_blank'; el.rel = 'noopener'; } }
+    else el.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false && k !== '') el.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return el;
+}
+function sv(tag, attrs) { const el = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v); return el; }
+const tipEl = $('#tip');
+function showTip(ev, lines) {
+  tipEl.replaceChildren(...lines.filter(Boolean).map((l, i) => h('div', i ? {style: 'color:var(--ink-2)'} : {style: 'font-weight:650'}, l)));
+  tipEl.style.display = 'block';
+  tipEl.style.left = Math.min(ev.clientX + 14, innerWidth - tipEl.offsetWidth - 8) + 'px';
+  tipEl.style.top = Math.min(ev.clientY + 14, innerHeight - tipEl.offsetHeight - 8) + 'px';
+}
+const hideTip = () => { tipEl.style.display = 'none'; };
+// touch screens: a tap shows the tooltip; the next tap or any scroll clears it
+document.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') hideTip(); }, true);
+addEventListener('scroll', hideTip, {passive: true, capture: true});
+
+/* refresh: reload every 5 min while visible (and on return to the tab), keeping the scroll position */
+const LOADED = Date.now();
+function maybeReload() {
+  if (document.visibilityState !== 'visible' || !navigator.onLine || Date.now() - LOADED < 5 * 6e4) return;
+  try { sessionStorage.setItem('mdScroll', String(scrollY)); } catch (e) {}
+  location.reload();
+}
+setInterval(maybeReload, 60000);
+document.addEventListener('visibilitychange', maybeReload);
+try { const sy = sessionStorage.getItem('mdScroll'); if (sy) { sessionStorage.removeItem('mdScroll'); addEventListener('load', () => scrollTo(0, +sy)); } } catch (e) {}
+const fmt = (v, d = 2) => v == null ? '' : Number(v).toLocaleString('en-IN', {minimumFractionDigits: d, maximumFractionDigits: d});
+const dmy = iso => { const [y, m, d] = iso.slice(0, 10).split('-'); return `${d}-${m}-${y}`; };
+const hm = iso => iso.slice(11, 16);
+const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const REG = {IN: 'IN', US: 'US', EU: 'EU', CN: 'CN', JP: 'JP', UK: 'UK', GL: 'GLB'};
+const tag = r => h('span', {class: 'tag'}, REG[r] || r);
+const evTitle = t => t.replace(/^(USD|EUR|CNY|JPY|GBP|All) /, '');
+const istDay = d => new Date(d.getTime() + (330 + d.getTimezoneOffset()) * 6e4);
+const todayISO = (() => { const t = istDay(new Date()); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; })();
+function ago(iso) { const m = (Date.now() - new Date(iso)) / 6e4;
+  return m < 60 ? `${Math.max(1, Math.round(m))}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : `${dmy(iso)}`; }
+function countdown(iso) { const ms = new Date(iso) - new Date(); if (ms < 0) return 'done';
+  const d = Math.floor(ms / 864e5), hr = Math.floor(ms % 864e5 / 36e5), mi = Math.floor(ms % 36e5 / 6e4);
+  return d ? `${d}d ${hr}h` : hr ? `${hr}h ${mi}m` : `${mi}m`; }
+// choices survive the 5-minute reload (this tab only)
+const ui = { get(k) { try { return JSON.parse(sessionStorage.getItem('md:' + k)); } catch (e) { return null; } },
+  set(k, v) { try { sessionStorage.setItem('md:' + k, JSON.stringify(v)); } catch (e) {} } };
+function seg(el, options, state, key, redraw) {
+  const saved = ui.get(el.id);
+  if (options.includes(saved)) state[key] = saved;
+  const bs = options.map(o => h('button', {type: 'button', 'aria-pressed': String(state[key] === o)}, o));
+  bs.forEach((b, i) => { b.onclick = () => { state[key] = options[i]; ui.set(el.id, options[i]);
+    bs.forEach(x => x.setAttribute('aria-pressed', String(x === b))); redraw(); }; });
+  el.replaceChildren(...bs);
+}
+
+/* ---------- header ---------- */
+$('#updated').textContent = `Updated ${dmy(D.generated)} at ${hm(D.generated)} IST`;
+if (Date.now() - new Date(D.generated) > 45 * 6e4) { $('#updated').className = 'stale'; $('#updated').textContent += ' · delayed'; }
+$('#foot').textContent = 'For information only, not investment advice. Data refreshes every 15 minutes; this page reloads every 5. Sources: RBI, PIB, Federal Reserve, ECB, ForexFactory, NSE, BSE, NSDL, Yahoo Finance, Moneycontrol (past FII/DII days) and Indian financial news sites.';
+function nextBox(label, nx, india) {
+  if (!nx) return null;
+  const d = new Date(nx.ts);
+  return h('div', {class: 'next' + (india ? ' in' : '')},
+    h('div', {}, h('div', {class: 'k'}, label),
+      h('div', {class: 't'}, india ? null : [tag(nx.region), ' '], evTitle(nx.title), nx.approx ? h('span', {class: 'approx'}, ' ~') : null),
+      h('div', {class: 'w'}, `${DAYS[istDay(d).getDay()]} ${dmy(nx.ts)} · ${hm(nx.ts)} IST`)),
+    h('div', {class: 'cd'}, countdown(nx.ts)));
+}
+function drawNext() {
+  const fut = D.events.filter(e => new Date(e.ts) > new Date());
+  $('#next').replaceChildren(...[
+    nextBox('Next India event', fut.find(e => e.region === 'IN' && e.impact !== 'Low'), true),
+    nextBox('Next global event · high impact', fut.find(e => e.region !== 'IN' && e.impact === 'High'), false)].filter(Boolean));
+}
+drawNext(); setInterval(drawNext, 30000);
+
+/* ---------- app bar clock ---------- */
+function tick() { const t = istDay(new Date());
+  $('#clock').textContent = `${DAYS[t.getDay()]} ${String(t.getDate()).padStart(2, '0')}-${String(t.getMonth() + 1).padStart(2, '0')}-${t.getFullYear()} · ${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')} IST`; }
+tick(); setInterval(tick, 20000);
+
+/* ---------- India policy snapshot ---------- */
+(function () {
+  const el = $('#policy'), R = D.rbi;
+  if (!R) { el.append(h('div', {class: 'empty'}, 'RBI rates load on the next refresh.')); return; }
+  const P = R.policy, pct = v => v == null ? '—' : `${fmt(v)}%`;
+  const last = (D.repo_history || []).slice(-1)[0];
+  let chip = null;
+  if (last) { const kind = last.chg_bp > 0 ? 'hike' : last.chg_bp < 0 ? 'cut' : 'hold';
+    chip = h('span', {class: 'chg ' + kind}, `${last.chg_bp > 0 ? '+' : ''}${last.chg_bp} bp on ${dmy(last.date)}`); }
+  el.append(h('div', {class: 'repo'}, h('div', {}, h('div', {class: 'k'}, 'Policy repo rate'), h('div', {class: 'big'}, pct(P.repo))), chip));
+  const cell = (k, v) => h('div', {}, h('div', {class: 'k'}, k), h('div', {class: 'v'}, v));
+  el.append(h('div', {class: 'rates'},
+    cell('SDF', pct(P.sdf)), cell('MSF', pct(P.msf)), cell('CRR', pct(P.crr)), cell('SLR', pct(P.slr)),
+    cell('Bank rate', pct(P.bank_rate)), cell('Call money', R.call ? `${fmt(R.call[0])}–${fmt(R.call[1])}%` : '—'),
+    cell('RBI ref USD/INR', R.fx && R.fx.USD ? fmt(R.fx.USD, 4) : '—'),
+    cell('10Y G-sec', (() => { const g = (R.gsec || []).find(x => x.year - new Date().getFullYear() >= 9 && x.year - new Date().getFullYear() <= 11); return g ? pct(g.yield) : '—'; })())));
+  const today = todayISO, mpc = D.mpc || [];
+  const done = D.mpc_last ? D.mpc_last.date : '';
+  const nxt = mpc.find(m => m.end >= today && m.end !== done), prv = [...mpc].reverse().find(m => m.end < today || m.end === done);
+  const days = iso => Math.round((new Date(iso) - new Date(today)) / 864e5);
+  const when = n => n <= 0 ? 'decision today, 10:00 IST' : n === 1 ? 'decision tomorrow' : `decision in ${n} days`;
+  el.append(h('div', {class: 'mpc'},
+    h('div', {}, h('div', {class: 'k'}, 'Last MPC decision'), h('div', {class: 'v'}, prv ? dmy(prv.end) : '—'),
+      h('div', {class: 's'}, prv && done === prv.end && D.mpc_last.actual ? D.mpc_last.actual.replace(/^r/, 'R') : last && prv && last.date === prv.end ? `Repo ${last.chg_bp > 0 ? 'raised' : last.chg_bp < 0 ? 'cut' : 'held'} ${Math.abs(last.chg_bp)} bp to ${pct(last.repo)}` : '')),
+    h('div', {}, h('div', {class: 'k'}, 'Next MPC meeting'), h('div', {class: 'v'}, nxt ? `${dmy(nxt.start)} → ${dmy(nxt.end)}` : 'Schedule not yet published'),
+      h('div', {class: 's'}, nxt ? when(days(nxt.end)) : ''))));
+  $('#policyHint').textContent = `Reserve Bank of India · checked ${dmy(R.at)} ${hm(R.at)}`;
+})();
+
+/* ---------- India yield curve (T-bills + G-secs, with repo as reference) ---------- */
+(function () {
+  const el = $('#curve'), R = D.rbi;
+  if (!R || !(R.gsec || []).length) { el.append(h('div', {class: 'empty'}, 'Yields load with the RBI rates.')); return; }
+  const yr0 = new Date().getFullYear();
+  const pts = [...(R.tbill || []).map(t => ({lbl: t.days < 120 ? '3M' : t.days < 250 ? '6M' : '1Y', y: t.yield, name: `${t.days}-day T-bill (last auction cut-off)`})),
+    ...R.gsec.map(g => ({lbl: `${g.year - yr0}Y`, y: g.yield, name: `${g.name} · ${g.year - yr0}-year`}))];
+  const repo = R.policy.repo, ten = R.gsec.find(g => g.year - yr0 >= 9 && g.year - yr0 <= 11);
+  el.append(h('div', {class: 'curve-kpi'},
+    ten ? h('div', {}, h('div', {class: 'k'}, '10Y G-sec'), h('div', {class: 'v'}, `${fmt(ten.yield)}%`)) : null,
+    ten ? h('div', {}, h('div', {class: 'k'}, '10Y over repo'), h('div', {class: 'v'}, `${ten.yield - repo >= 0 ? '+' : ''}${Math.round((ten.yield - repo) * 100)} bp`)) : null,
+    h('div', {}, h('div', {class: 'k'}, '30Y − 3M'), h('div', {class: 'v'}, `${Math.round((pts[pts.length - 1].y - pts[0].y) * 100)} bp`))));
+  const W = 360, H = 190, L = 6, Rr = 6, T = 18, B = 22;
+  const lo = Math.min(repo, ...pts.map(p => p.y)) - 0.25, hi = Math.max(repo, ...pts.map(p => p.y)) + 0.15;
+  const X = i => L + i * (W - L - Rr) / (pts.length - 1), Y = v => T + (hi - v) / (hi - lo) * (H - T - B);
+  const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'India government yield curve'});
+  svg.append(sv('line', {x1: L, x2: W - Rr, y1: Y(repo), y2: Y(repo), stroke: 'var(--india)', 'stroke-dasharray': '4 4', 'stroke-width': 1.2}));
+  const rl = sv('text', {x: W - Rr, y: Y(repo) + 13, 'text-anchor': 'end'}); rl.textContent = `Repo ${fmt(repo)}%`; rl.style.fill = 'var(--india)'; svg.append(rl);
+  svg.append(sv('polyline', {points: pts.map((p, i) => `${X(i)},${Y(p.y)}`).join(' '), fill: 'none', stroke: 'var(--accent)', 'stroke-width': 2, 'stroke-linejoin': 'round'}));
+  pts.forEach((p, i) => {
+    svg.append(sv('circle', {cx: X(i), cy: Y(p.y), r: 4, fill: 'var(--accent)', stroke: 'var(--surface)', 'stroke-width': 2}));
+    const v = sv('text', {x: X(i), y: Y(p.y) - 9, 'text-anchor': i === 0 ? 'middle' : i === pts.length - 1 ? 'end' : 'middle', class: 'val'}); v.textContent = fmt(p.y); svg.append(v);
+    const lb = sv('text', {x: X(i), y: H - 4, 'text-anchor': i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle'}); lb.textContent = p.lbl; svg.append(lb);
+    const hit = sv('rect', {x: X(i) - 18, y: 0, width: 36, height: H, fill: 'transparent'});
+    hit.addEventListener('mousemove', ev => showTip(ev, [p.name, `Yield ${fmt(p.y, 4)}%`, `${p.y - repo >= 0 ? '+' : ''}${Math.round((p.y - repo) * 100)} bp vs repo`]));
+    hit.addEventListener('mouseleave', hideTip); svg.append(hit);
+  });
+  el.append(svg);
+  $('#curveHint').textContent = `G-sec yields as on ${R.gsec_asof ? dmy(R.gsec_asof) : '—'} · T-bills at last auction · RBI`;
+})();
+
+/* ---------- coming-up counts ---------- */
+(function () {
+  const now = new Date(), wk = new Date(now.getTime() + 7 * 864e5);
+  const inWeek = D.events.filter(e => { const t = new Date(e.ts); return t > now && t <= wk; });
+  const nIn = inWeek.filter(e => e.region === 'IN' && e.impact !== 'Low').length;
+  const nGl = inWeek.filter(e => e.region !== 'IN' && e.impact === 'High').length;
+  const m30 = new Date(now.getTime() + 30 * 864e5);
+  const nIn30 = D.events.filter(e => { const t = new Date(e.ts); return t > now && t <= m30 && e.region === 'IN' && e.impact !== 'Low'; }).length;
+  $('#counts').append(h('div', {class: 'counts', style: 'grid-template-columns:repeat(3,minmax(0,1fr))'},
+    h('div', {}, h('div', {class: 'v', style: 'color:var(--india)'}, String(nIn)), h('div', {class: 'k'}, 'India · 7 days')),
+    h('div', {}, h('div', {class: 'v', style: 'color:var(--india)'}, String(nIn30)), h('div', {class: 'k'}, 'India · 30 days')),
+    h('div', {}, h('div', {class: 'v'}, String(nGl)), h('div', {class: 'k'}, 'Global high · 7 days'))));
+})();
+
+/* ---------- data status ---------- */
+(function () {
+  const S = D.status || {}, el = $('#status');
+  const groups = {};
+  for (const [name, v] of Object.entries(S)) (groups[v.group || 'Other'] = groups[v.group || 'Other'] || []).push([name, v]);
+  const order = ['Official', 'Calendars', 'Markets & flows', 'News', 'Publishing'];
+  const ageMin = iso => iso ? (Date.now() - new Date(iso)) / 6e4 : Infinity;
+  el.append(h('div', {class: 'status-grid'}, ...order.filter(g => groups[g]).map(g => h('div', {},
+    h('h4', {}, `${g} · ${groups[g].filter(([, v]) => v.ok).length}/${groups[g].length} OK`),
+    ...groups[g].sort((a, b) => a[0].localeCompare(b[0])).map(([name, v]) => {
+      const cls = !v.ok ? 'bad' : ageMin(v.last_ok) > 90 ? 'warn' : 'ok';
+      const when = v.last_ok ? `${dmy(v.last_ok).slice(0, 5)} ${hm(v.last_ok)}` : 'never';
+      const row = h('div', {class: 'st'}, h('i', {class: cls}), h('span', {class: 'nm'}, name), h('span', {class: 't'}, when));
+      row.addEventListener('mousemove', ev => showTip(ev, [name, v.ok ? 'Working' : 'Failing', v.note, v.last_ok ? `Last good update ${dmy(v.last_ok)} ${hm(v.last_ok)}` : '']));
+      row.addEventListener('mouseleave', hideTip);
+      return row;
+    })))));
+  if (!Object.keys(S).length) el.replaceChildren(h('div', {class: 'empty'}, 'Status appears after the next refresh cycle.'));
+})();
+
+/* ---------- market strip: India first, then global cues ---------- */
+const INDIA_SYMS = ['^NSEI', '^NSEBANK', '^INDIAVIX', 'INR=X'];
+const mIndia = D.markets.filter(m => INDIA_SYMS.includes(m.sym)), mGlobal = D.markets.filter(m => !INDIA_SYMS.includes(m.sym));
+const gIndia = h('div', {class: 'mgroup in'}, h('div', {class: 'mlabel'}, 'India'), h('div', {class: 'tiles', id: 'tilesIn'}));
+const gGlobal = h('div', {class: 'mgroup'}, h('div', {class: 'mlabel'}, 'Global cues'), h('div', {class: 'tiles', id: 'tilesGl'}));
+$('#tiles').append(gIndia, gGlobal);
+for (const m of [...mIndia, ...mGlobal]) {
+  const vals = m.spark || [], up = m.chg_pct >= 0;
+  const svg = sv('svg', {viewBox: '0 0 100 28', preserveAspectRatio: 'none', 'aria-label': m.name + ', last month'});
+  if (vals.length > 1) {
+    const lo = Math.min(...vals), hi = Math.max(...vals), span = (hi - lo) || 1;
+    const X = i => i * 100 / (vals.length - 1), Y = v => 25 - (v - lo) / span * 22;
+    const pts = vals.map((v, i) => `${X(i)},${Y(v)}`).join(' ');
+    svg.append(sv('polygon', {points: `0,28 ${pts} 100,28`, fill: up ? 'var(--up)' : 'var(--down)', opacity: .08}),
+      sv('polyline', {points: pts, fill: 'none', stroke: up ? 'var(--up)' : 'var(--down)', 'stroke-width': 1.6,
+        'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round'}));
+    svg.addEventListener('mousemove', ev => { const r = svg.getBoundingClientRect();
+      const i = Math.max(0, Math.min(vals.length - 1, Math.round((ev.clientX - r.left) / r.width * (vals.length - 1))));
+      showTip(ev, [m.name, fmt(vals[i]), i === vals.length - 1 ? 'latest' : `${vals.length - 1 - i} sessions ago`]); });
+    svg.addEventListener('mouseleave', hideTip);
+  }
+  $(INDIA_SYMS.includes(m.sym) ? '#tilesIn' : '#tilesGl').append(h('div', {class: 'tile'}, h('div', {class: 'n'}, m.name), h('div', {class: 'v'}, fmt(m.last)),
+    h('div', {class: 'c ' + (up ? 'up' : 'down')}, `${up ? '▲' : '▼'} ${fmt(Math.abs(m.chg_pct))}%`), svg));
+}
+if ((D.fiidii || []).length) {
+  const f = D.fiidii[D.fiidii.length - 1];
+  for (const [n, v] of [['FII net, ₹ Cr', f.fii_net], ['DII net, ₹ Cr', f.dii_net]]) { const up = v >= 0;
+    $('#tilesIn').append(h('div', {class: 'tile'}, h('div', {class: 'n'}, n), h('div', {class: 'v'}, `${up ? '+' : '−'}${fmt(Math.abs(v), 0)}`),
+      h('div', {class: 'c ' + (up ? 'up' : 'down')}, up ? 'Net buyers' : 'Net sellers'), h('div', {class: 'note', style: 'margin-top:8px'}, dmy(f.date)))); }
+}
+
+/* ---------- FII / DII: month calendar, day detail, daily bars ----------
+   Three markets share one calendar. Each has two series, a and b: FII and DII in the cash
+   market, index and stock contracts (FII only) in futures and options. */
+(function () {
+  const cal = $('#fdCal'), side = $('#fdSide');
+  if (!(D.fiidii || []).length) { cal.append(h('div', {class: 'empty'}, 'FII / DII figures load on the next refresh.')); return; }
+  const row = (date, a, b) => ({date, a: a[2], b: b[2], ab: a[0], as: a[1], bb: b[0], bs: b[1]});
+  const fo = i => (D.fiifo || []).map(r => row(r[0], r.slice(i, i + 3), r.slice(i + 3, i + 6)));
+  const MK = {
+    Cash: {rows: D.fiidii.map(r => row(r.date, [r.fii_buy, r.fii_sell, r.fii_net], [r.dii_buy, r.dii_sell, r.dii_net])),
+      a: 'FII', b: 'DII', long: ['FII', 'DII'], ca: '--fii', cb: '--dii', due: 'due ~6 pm', hint: 'NSE + BSE combined, provisional'},
+    Futures: {rows: fo(1), a: 'Index', b: 'Stock', long: ['Index futures', 'Stock futures'], ca: '--idx', cb: '--stk', due: 'due ~7 pm', hint: 'FII only, NSE',
+      note: 'A futures buy can be a new long or a short being closed, so this is trading activity, not money coming into India.'},
+    Options: {rows: fo(7), a: 'Index', b: 'Stock', long: ['Index options', 'Stock options'], ca: '--idx', cb: '--stk', due: 'due ~7 pm', hint: 'FII only, NSE',
+      note: 'Option values are strike price × quantity, as NSE reports them, not the premium paid. Calls and puts are added together, so + or − does not show a bullish or bearish view.'},
+  };
+  const names = Object.keys(MK).filter(k => MK[k].rows.length);
+  const MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const S = {mkt: 'Cash', who: 'Both', m: 0, day: null};
+  let K, F, by, months;
+  const sg = v => `${v >= 0 ? '+' : '−'}${fmt(Math.abs(v), 0)}`;
+  const phone = matchMedia('(max-width: 640px)');
+  const big = v => { const x = Math.abs(v), s = v >= 0 ? '+' : '−';      // calendar cells only
+    return x >= 99999.5 ? `${s}${fmt(x / 1e5, 2)}L` : phone.matches && x >= 999.5 ? `${s}${fmt(x / 1e3, 1)}k` : sg(v); };
+  const cls = v => v >= 0 ? 'up' : 'down';
+  const sum = (rs, k) => rs.reduce((t, r) => t + r[k], 0);
+  const iso = d => d.toISOString().slice(0, 10);
+  const inMonth = () => F.filter(r => r.date.startsWith(months[S.m]));
+  const both = () => S.who === 'Both', key = () => S.who === K.b ? 'b' : 'a';
+  const dot = k => h('i', {style: `background:var(${k === 'a' ? K.ca : K.cb})`});
+  const line = (k, v) => h('div', {class: 'r'}, dot(k), h('em', {}, K[k]), h('span', {class: cls(v)}, big(v)));
+  const body = o => both() ? [line('a', o.a), line('b', o.b)] : [h('div', {class: 'one ' + cls(o[key()])}, big(o[key()]))];
+  const legend = () => [h('span', {}, dot('a'), K.long[0]), h('span', {}, dot('b'), K.long[1])];
+  const pick = d => { S.day = d; ui.set('fdDay', d === F[F.length - 1].date ? null : d); draw(); };
+  function setMarket() {
+    K = MK[S.mkt]; F = K.rows; by = Object.fromEntries(F.map(r => [r.date, r]));
+    months = [...new Set(F.map(r => r.date.slice(0, 7)))];
+    const was = ui.get('fdDay');
+    S.day = was && by[was] ? was : F[F.length - 1].date;
+    S.m = months.indexOf(S.day.slice(0, 7));
+    S.who = 'Both';
+    seg($('#fdWho'), ['Both', K.a, K.b], S, 'who', drawCal);
+    $('#fdHint').textContent = `${K.hint} · latest ${dmy(F[F.length - 1].date)}`;
+    draw();
+  }
+  function drawCal() {
+    const ym = months[S.m], [y, m] = ym.split('-').map(Number), rs = inMonth();
+    const prev = h('button', {'aria-label': 'Previous month'}, '‹'), next = h('button', {'aria-label': 'Next month'}, '›');
+    prev.disabled = S.m === 0; next.disabled = S.m === months.length - 1;
+    const go = n => { S.m += n; const r = inMonth(); pick(r[r.length - 1].date); };
+    prev.onclick = () => go(-1); next.onclick = () => go(1);
+    $('#fdNav').replaceChildren(prev, h('b', {}, `${MN[m - 1]} ${y}`), next);
+    const mx = Math.max(...rs.map(r => Math.abs(r[key()]))) || 1;
+    const g = h('div', {class: 'fd-grid'}, ...['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Week'].map(x => h('div', {class: 'hd'}, x)));
+    const d = new Date(Date.UTC(y, m - 1, 1)), end = new Date(Date.UTC(y, m, 0));
+    d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+    const special = [], shown = [];
+    while (d <= end) {
+      const wk = [], cells = [];
+      for (let i = 0; i < 7; i++, d.setUTCDate(d.getUTCDate() + 1)) {
+        const k = iso(d), r = by[k], here = k.startsWith(ym);
+        if (here && r) wk.push(r);
+        if (i > 4) { if (here && r) special.push(r); continue; }
+        if (!here) { cells.push(h('div', {})); continue; }
+        if (!r) { cells.push(h('div', {class: 'fd-c off'}, h('div', {class: 'd'}, String(d.getUTCDate())),
+          h('span', {}, k === todayISO ? K.due : k < todayISO && k > F[0].date ? 'no data' : ''))); continue; }
+        const b = h('button', {class: 'fd-c', 'aria-pressed': String(S.day === k),
+          'aria-label': `${dmy(k)}: ${K.long[0]} ${sg(r.a)}, ${K.long[1]} ${sg(r.b)} crore`}, h('div', {class: 'd'}, String(d.getUTCDate())), ...body(r));
+        if (!both()) b.style.background = `color-mix(in srgb, var(--${r[key()] >= 0 ? 'up' : 'down'}) ${Math.round(6 + 24 * Math.abs(r[key()]) / mx)}%, var(--surface))`;
+        b.onclick = () => { pick(k); cal.querySelector('[aria-pressed="true"]').focus({preventScroll: true}); };
+        shown.push(r); cells.push(b);
+      }
+      if (!cells.some(c => c.className)) continue;
+      const t = wk.length ? {a: sum(wk, 'a'), b: sum(wk, 'b')} : null;
+      if (t) shown.push(t);
+      g.append(...cells, t ? h('div', {class: 'fd-c wk'}, h('div', {class: 'd'}, 'Total'), ...body(t)) : h('div', {}));
+    }
+    const lakh = shown.some(r => (both() ? ['a', 'b'] : [key()]).some(k => Math.abs(r[k]) >= 99999.5));
+    cal.replaceChildren(g, h('div', {class: 'fd-leg'}, ...(both() ? legend() : [h('span', {}, 'Darker shade = bigger flow')]),
+      lakh ? h('span', {}, 'L = lakh crore') : null, phone.matches ? h('span', {}, 'k = thousand crore') : null,
+      ...special.map(r => h('span', {}, `Weekend session ${dmy(r.date)}: ${K.a} ${sg(r.a)}, ${K.b} ${sg(r.b)} (in week total)`))),
+      ...(K.note ? [h('div', {class: 'note', style: 'margin-top:8px'}, K.note)] : []));
+  }
+  function drawSide() {
+    const r = by[S.day], rs = inMonth(), c = v => v == null ? '—' : fmt(v, 0);
+    const tot = r.ab == null || r.bb == null ? [null, null] : [r.ab + r.bb, r.as + r.bs];
+    const tr = (n, b, s, v) => h('tr', {}, h('td', {}, n), h('td', {class: 'num'}, c(b)), h('td', {class: 'num'}, c(s)), h('td', {class: 'num ' + cls(v)}, h('b', {}, sg(v))));
+    const mt = (k, n) => h('div', {class: 'kpi'}, h('div', {class: 'k'}, n), h('div', {class: 'v ' + cls(sum(rs, k))}, `${sg(sum(rs, k))} Cr`),
+      h('div', {class: 'note'}, `net bought on ${rs.filter(x => x[k] >= 0).length} of ${rs.length} days`));
+    const mName = MN[Number(months[S.m].slice(5)) - 1];
+    side.replaceChildren(h('h4', {}, `${DAYS[new Date(S.day + 'T00:00:00Z').getUTCDay()]} ${dmy(S.day)}${S.mkt === 'Cash' ? '' : ' · FII ' + S.mkt.toLowerCase()}`),
+      h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, '₹ crore'), h('th', {class: 'num'}, 'Bought'), h('th', {class: 'num'}, 'Sold'), h('th', {class: 'num'}, 'Net'))),
+        h('tbody', {}, tr(K.a, r.ab, r.as, r.a), tr(K.b, r.bb, r.bs, r.b), tr('Together', tot[0], tot[1], r.a + r.b))),
+      h('h4', {}, `${mName} total${S.m === months.length - 1 ? ' so far' : ''}`),
+      h('div', {class: 'kpis'}, mt('a', K.long[0]), mt('b', K.long[1])),
+      bars(rs, mName), h('div', {class: 'fd-leg'}, ...legend(), h('span', {}, 'above the line = bought')));
+  }
+  function bars(rs, mName) {
+    const W = 420, H = 170, B = 16, all = rs.flatMap(r => [r.a, r.b, 0]), mx = Math.max(...all), mn = Math.min(...all);
+    const Y = v => 4 + (mx - v) / ((mx - mn) || 1) * (H - B - 8), slot = W / Math.max(rs.length, 10), bw = Math.min(9, (slot - 5) / 2);
+    const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': `${K.long[0]} and ${K.long[1]}, net by day, ${mName}`});
+    rs.forEach((r, i) => {
+      const cx = slot * (i + .5);
+      [['a', -bw - 1, K.ca], ['b', 1, K.cb]].forEach(([k, dx, col]) => { const v = r[k];
+        svg.append(sv('rect', {x: cx + dx, y: Math.min(Y(v), Y(0)), width: bw, height: Math.max(1, Math.abs(Y(v) - Y(0))), rx: 2, fill: `var(${col})`})); });
+      if (rs.length <= 12 || i % 3 === 0) { const t = sv('text', {x: cx, y: H - 2, 'text-anchor': 'middle', style: 'font-size:10.5px;fill:var(--ink-3)'}); t.textContent = r.date.slice(8); svg.append(t); }
+      const hit = sv('rect', {x: cx - slot / 2, y: 0, width: slot, height: H, fill: 'transparent'});
+      hit.addEventListener('mousemove', ev => showTip(ev, [dmy(r.date), `${K.long[0]} ${sg(r.a)} Cr`, `${K.long[1]} ${sg(r.b)} Cr`]));
+      hit.addEventListener('mouseleave', hideTip); svg.append(hit);
+    });
+    svg.append(sv('line', {x1: 0, x2: W, y1: Y(0), y2: Y(0), stroke: 'var(--ink-3)', 'stroke-width': 1}));
+    return svg;
+  }
+  function draw() { drawCal(); drawSide(); }
+  phone.addEventListener('change', drawCal);
+  seg($('#fdMkt'), names, S, 'mkt', setMarket);
+  if (names.length < 2) $('#fdMkt').remove();
+  setMarket();
+})();
+
+/* ---------- event calendar, grouped by day ---------- */
+const impOk = (e, f) => f === 'All' ? true : f === 'High' ? e.impact === 'High' : e.impact !== 'Low';
+const evState = {india: 'High + Med', global: 'High'};
+function drawEvents() {
+  drawList($('#eventsIn'), D.events.filter(e => e.region === 'IN' && impOk(e, evState.india)), true);
+  drawList($('#eventsGl'), D.events.filter(e => e.region !== 'IN' && impOk(e, evState.global)), false);
+}
+function drawList(el, rows, india) {
+  const out = [];
+  let day = '';
+  for (const e of rows) {
+    const d = e.ts.slice(0, 10);
+    if (d !== day) {
+      day = d;
+      const wd = DAYS[istDay(new Date(e.ts)).getDay()];
+      out.push(h('div', {class: 'day'}, `${wd} ${dmy(e.ts)}`, d === todayISO ? h('span', {class: 'today'}, 'Today') : null));
+    }
+    const fx = [];
+    if (e.actual) fx.push('Actual ', h('b', {class: 'act', title: e.actual_src ? 'Source: ' + e.actual_src : ''}, e.actual), '   ');
+    if (e.forecast) fx.push('Exp ', h('b', {}, e.forecast), '   ');
+    if (e.previous) fx.push('Prev ', h('b', {}, e.previous));
+    if (/headline/.test(e.actual_src || '')) fx.push('  · ' + e.actual_src);
+    const past = new Date(e.ts) < new Date();
+    out.push(h('div', {class: 'ev' + (past ? ' past' : '') + (e.released ? ' out' : '') + (india ? ' in' : '')},
+      h('div', {class: 'tm'}, hm(e.ts)),
+      india ? null : h('div', {}, tag(e.region)),
+      h('div', {}, h('div', {class: 'tt'}, evTitle(e.title), e.approx ? h('span', {class: 'approx', title: 'Expected from release pattern, not yet confirmed'}, ' ~') : null),
+        fx.length ? h('div', {class: 'fx'}, ...fx) : null,
+        e.angle ? h('div', {class: 'angle'}, 'For India: ' + e.angle) : null),
+      h('div', {class: 'cd'}, h('span', {class: 'pill ' + e.impact}, e.impact), e.released ? h('div', {class: 'ok'}, '✓ released') : h('div', {}, !past ? 'in ' + countdown(e.ts) : india && !/begins/.test(e.title) ? 'awaited' : 'done'))));
+  }
+  el.replaceChildren(...(out.length ? out : [h('div', {class: 'empty'}, 'No events for this filter.')]));
+}
+seg($('#inImpact'), ['High', 'High + Med', 'All'], evState, 'india', drawEvents);
+seg($('#glImpact'), ['High', 'High + Med'], evState, 'global', drawEvents);
+drawEvents(); setInterval(drawEvents, 60000);
+
+/* ---------- news tabs ---------- */
+const stories = D.top || [], latest = D.news || [], dig = D.digest && D.digest.stories ? D.digest.stories : [];
+const newsState = {tab: 'India'};
+function sources(list) { return list.map(x => h('span', {class: 'src'}, x)); }
+const storyRow = (n, i) => h('div', {class: 'story'}, h('div', {class: 'rk'}, String(i + 1)),
+  h('div', {}, h('a', {class: 'hl', href: n.link}, n.title),
+    h('div', {class: 'ms'}, n.sources.length > 1 ? h('span', {class: 'cov'}, `${n.sources.length} sites`) : null, ...sources(n.sources), ago(n.published))));
+function drawNews() {
+  const el = $('#news'), hint = $('#newsHint');
+  if (newsState.tab === 'India' || newsState.tab === 'Global') {
+    const list = stories.filter(n => newsState.tab === 'India' ? n.india : !n.india);
+    hint.textContent = 'ranked by sites covering it · last 48h';
+    el.replaceChildren(...(list.length ? list.map(storyRow) : [h('div', {class: 'empty'}, 'No stories in the last 48 hours.')]));
+  } else if (newsState.tab === 'Latest') {
+    hint.textContent = 'newest first';
+    el.replaceChildren(...(latest.length ? latest.map(n => h('div', {class: 'story', style: 'grid-template-columns:minmax(0,1fr)'},
+      h('div', {}, h('a', {class: 'hl', href: n.link}, n.title), h('div', {class: 'ms'}, h('span', {class: 'src'}, n.source), ago(n.published)))))
+      : [h('div', {class: 'empty'}, 'No headlines yet.')]));
+  } else {
+    hint.textContent = D.digest ? `written ${dmy(D.digest.at)} ${hm(D.digest.at)}` : '';
+    el.replaceChildren(...(dig.length ? dig.map((st, i) => h('div', {class: 'story'}, h('div', {class: 'rk'}, String(i + 1)),
+      h('div', {}, h('a', {class: 'hl', href: st.link}, st.headline), h('div', {class: 'take'}, st.takeaway),
+        h('div', {class: 'ms'}, ...sources(st.sources)))))
+      : [h('div', {class: 'empty'}, 'The AI summary is written with the 08:30 IST morning brief.')]));
+  }
+}
+seg($('#newsTabs'), ['India', 'Global', 'Latest', 'AI summary'], newsState, 'tab', drawNews);
+$('#newsTabs').className = 'tabs';
+drawNews();
+
+/* ---------- commentary feed ---------- */
+const feedState = {src: 'India'};
+const feedKeep = c => feedState.src === 'All' ? true : feedState.src === 'India' ? c.region === 'IN'
+  : feedState.src === 'Global' ? c.region !== 'IN' : c.source === feedState.src;
+function drawFeed() {
+  const rows = D.commentary.filter(feedKeep).slice(0, 60);
+  $('#feed').replaceChildren(...(rows.length ? rows.map(c => h('article', {class: 'post'},
+    h('div', {class: 'ms'}, tag(c.region), h('span', {class: 'kind'}, `${c.source} ${c.kind}`), `· ${dmy(c.published)} ${hm(c.published)}`,
+      c.tone && c.tone !== 'NA' ? h('span', {class: 'tone ' + c.tone}, h('i'), c.tone) : null,
+      c.importance === 3 ? h('span', {class: 'star'}, 'Market-moving') : null),
+    h('a', {class: 'tt', href: c.link, style: 'display:block'}, c.title),
+    c.speaker ? h('div', {class: 'sp'}, c.speaker) : null,
+    c.summary && c.summary.length ? h('ul', {}, c.summary.map(x => h('li', {}, x))) : null,
+    c.quote ? h('blockquote', {}, '“' + c.quote + '”') : null))
+    : [h('div', {class: 'empty'}, 'Nothing in the last 90 days.')]));
+}
+seg($('#feedSrc'), ['India', 'RBI', 'PIB', 'Global', 'All'], feedState, 'src', drawFeed);
+drawFeed();
+
+/* ---------- policy tone tracker ---------- */
+(function () {
+  const el = $('#tone'), now = Date.now(), t0 = now - 90 * 864e5;
+  const any = ['RBI', 'Fed', 'ECB'].some(b => (D.tone[b] || []).length);
+  if (!any) { el.append(h('div', {class: 'empty'}, 'Tone readings appear as speeches and statements are analysed.')); return; }
+  el.append(h('div', {class: 'axis-lbl'}, h('span', {}, '90 days ago'), h('span', {}, 'today')));
+  for (const bank of ['RBI', 'Fed', 'ECB']) {
+    const pts = D.tone[bank] || [];
+    const svg = sv('svg', {viewBox: '0 0 300 38', preserveAspectRatio: 'none', role: 'img', 'aria-label': bank + ' tone, last 90 days'});
+    const Y = v => 19 - v * 8;
+    svg.append(sv('rect', {x: 0, y: 1, width: 300, height: 36, rx: 6, fill: 'var(--sunk)'}),
+      sv('line', {x1: 0, x2: 300, y1: 19, y2: 19, stroke: 'var(--line)', 'vector-effect': 'non-scaling-stroke'}));
+    for (const p of pts) {
+      const x = Math.max(6, Math.min(294, (new Date(p.date) - t0) / (now - t0) * 300));
+      const col = p.score > 0.25 ? 'var(--hawk)' : p.score < -0.25 ? 'var(--dove)' : 'var(--neutral)';
+      const c = sv('circle', {cx: x, cy: Y(p.score), r: 4.5, fill: col, stroke: 'var(--surface)', 'stroke-width': 1.5});
+      const hit = sv('circle', {cx: x, cy: Y(p.score), r: 11, fill: 'transparent'});
+      hit.addEventListener('mousemove', ev => showTip(ev, [`${p.tone} (${p.score > 0 ? '+' : ''}${p.score})`, p.speaker || p.source, p.title, dmy(p.date)]));
+      hit.addEventListener('mouseleave', hideTip);
+      svg.append(c, hit);
+    }
+    const recent = pts.filter(p => new Date(p.date) > now - 30 * 864e5);
+    const avg = recent.length ? recent.reduce((a, p) => a + p.score, 0) / recent.length : null;
+    const lab = avg == null ? null : avg > 0.25 ? 'Hawkish' : avg < -0.25 ? 'Dovish' : 'Neutral';
+    el.append(h('div', {class: 'tone-row'}, h('div', {class: 'lbl'}, bank), svg,
+      h('div', {class: 'avg'}, lab ? h('span', {class: 'tone ' + lab}, h('i'), lab) : h('span', {class: 'note'}, 'no data'),
+        avg == null ? null : h('div', {class: 'note'}, `30d avg ${avg > 0 ? '+' : ''}${avg.toFixed(1)}`))));
+  }
+  el.append(h('div', {class: 'legend'}, h('span', {}, h('i', {style: 'background:var(--dove)'}), 'Dovish'),
+    h('span', {}, h('i', {style: 'background:var(--neutral)'}), 'Neutral'), h('span', {}, h('i', {style: 'background:var(--hawk)'}), 'Hawkish')));
+})();
+
+/* ---------- FPI flows ---------- */
+(function () {
+  const f = D.flows.slice(-25), el = $('#flows');
+  if (!f.length) { el.append(h('div', {class: 'empty'}, 'Flows build up day by day from NSDL.')); return; }
+  const last = f[f.length - 1], sum = (k) => f.reduce((a, x) => a + (x[k] || 0), 0);
+  const kv = (k, v) => h('div', {class: 'kpi'}, h('div', {class: 'k'}, k), h('div', {class: 'v ' + (v >= 0 ? 'up' : 'down')}, `${v >= 0 ? '+' : '−'}₹${fmt(Math.abs(v), 0)} Cr`));
+  el.append(h('div', {class: 'kpis'}, kv(`Equity · ${dmy(last.date)}`, last.fpi_equity), f.length > 1 ? kv(`Equity · last ${f.length} days`, sum('fpi_equity')) : kv(`Debt · ${dmy(last.date)}`, last.fpi_debt)));
+  if (f.length < 3) { el.append(h('div', {class: 'note'}, 'The daily bar chart starts once a few days of NSDL data have been collected.')); return; }
+  const W = 300, H = 120, mx = Math.max(...f.map(x => Math.abs(x.fpi_equity))) || 1, bw = (W - 4) / f.length;
+  const svg = sv('svg', {viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none', role: 'img', 'aria-label': 'FPI equity net flows by day'});
+  const Y = v => H / 2 - v / mx * (H / 2 - 6);
+  svg.append(sv('line', {x1: 0, x2: W, y1: H / 2, y2: H / 2, stroke: 'var(--line)', 'vector-effect': 'non-scaling-stroke'}));
+  f.forEach((x, i) => { const y = Y(x.fpi_equity), top0 = Math.min(y, H / 2), ht = Math.max(1, Math.abs(y - H / 2));
+    const r = sv('rect', {x: 2 + i * bw + 1, y: top0, width: Math.max(1, bw - 2), height: ht, rx: 2, fill: x.fpi_equity >= 0 ? 'var(--up)' : 'var(--down)'});
+    const hit = sv('rect', {x: 2 + i * bw, y: 0, width: bw, height: H, fill: 'transparent'});
+    hit.addEventListener('mousemove', ev => showTip(ev, [dmy(x.date), `Equity ₹${fmt(x.fpi_equity, 0)} Cr`, `Debt ₹${fmt(x.fpi_debt, 0)} Cr`]));
+    hit.addEventListener('mouseleave', hideTip); svg.append(r, hit); });
+  el.append(svg);
+})();
+
+/* ---------- latest India data ---------- */
+(function () {
+  const el = $('#data');
+  if (!D.data.length) { el.append(h('div', {class: 'empty'}, 'CPI, WPI, IIP and GDP values appear here as they are released.')); return; }
+  el.append(h('table', {}, h('thead', {}, h('tr', {}, h('th', {}, 'Indicator'), h('th', {}, 'Period'), h('th', {class: 'num'}, 'Actual'), h('th', {class: 'num'}, 'Prev'))),
+    h('tbody', {}, D.data.map(d => h('tr', {}, h('td', {}, h('a', {href: d.link}, d.indicator)), h('td', {}, d.period),
+      h('td', {class: 'num'}, h('b', {}, d.actual)), h('td', {class: 'num'}, d.previous))))));
+})();
+})();
+</script>
+</body>
+</html>
